@@ -1,0 +1,122 @@
+[
+  {
+    "name": "kernel",
+    "compressed": 64280521,
+    "extracted": 168998564
+  },
+  {
+    "name": "extscache-kit",
+    "compressed": 3021340845,
+    "extracted": 6054914094
+  },
+  {
+    "name": "extscache-kit-sdk",
+    "compressed": 1345115764,
+    "extracted": 3349200606
+  },
+  {
+    "name": "extscache-physics",
+    "compressed": 17414,
+    "extracted": 50720
+  },
+  {
+    "name": "core",
+    "compressed": 12811643,
+    "extracted": 55202611
+  },
+  {
+    "name": "asset",
+    "compressed": 31220188,
+    "extracted": 104927937
+  },
+  {
+    "name": "robot",
+    "compressed": 11151268,
+    "extracted": 37521714
+  },
+  {
+    "name": "app",
+    "compressed": 4842292,
+    "extracted": 15994660
+  },
+  {
+    "name": "robot-motion",
+    "compressed": 6192974,
+    "extracted": 23029355
+  },
+  {
+    "name": "gui",
+    "compressed": 17333795,
+    "extracted": 29914033
+  },
+  {
+    "name": "ros2",
+    "compressed": 105415376,
+    "extracted": 393107361
+  },
+  {
+    "name": "ros1",
+    "compressed": 17287,
+    "extracted": 50686
+  },
+  {
+    "name": "replicator",
+    "compressed": 20653321,
+    "extracted": 42408954
+  },
+  {
+    "name": "sensor",
+    "compressed": 15154973,
+    "extracted": 54988966
+  },
+  {
+    "name": "rl",
+    "compressed": 17268,
+    "extracted": 50704
+  },
+  {
+    "name": "test",
+    "compressed": 6239853,
+    "extracted": 13082836
+  },
+  {
+    "name": "example",
+    "compressed": 2700873,
+    "extracted": 12685093
+  },
+  {
+    "name": "storage",
+    "compressed": 1193493,
+    "extracted": 6525642
+  },
+  {
+    "name": "utils",
+    "compressed": 2177133,
+    "extracted": 11455954
+  },
+  {
+    "name": "benchmark",
+    "compressed": 1257889,
+    "extracted": 6683664
+  },
+  {
+    "name": "code-editor",
+    "compressed": 1293450,
+    "extracted": 6612742
+  },
+  {
+    "name": "cortex",
+    "compressed": 1291601,
+    "extracted": 6805613
+  },
+  {
+    "name": "robot-setup",
+    "compressed": 5145193,
+    "extracted": 20439532
+  },
+  {
+    "name": "template",
+    "compressed": 331083,
+    "extracted": 1678901
+  }
+]

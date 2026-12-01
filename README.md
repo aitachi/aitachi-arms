@@ -24,12 +24,18 @@ PiPER 双相机插接实验。四条原始录制包含主视角、腕部视角�
 
 ### 外部基准的覆盖范围
 
+在第二套插接环境中，SAPIEN 加载 RoboTwin 的 PiPER URDF，实时渲染双相机并执行相同的 32 个独立初态。基座、LoRA、RL Token 均为 **0/32**。LoRA 提前松开 13 次、超时 19 次，RL Token 提前松开 11 次、超时 21 次。特权 IK 对照为 **6/32**，保留所有初态计算成功率。两个负控制均为 0/32。这是自建任务的跨引擎试验。[逐回合记录](evidence/sim/twin-transfer/)
+
+![MuJoCo 与 SAPIEN 的插接成功率及区间](figures/06-engine-comparison.png)
+
 | 环境 | 已执行 | 判定 |
 | --- | --- | --- |
 | RoboDojo `plug_in_charger` | 官方任务的深度、包含、朝向和双臂回位判据；165 个官方复位布局 | 5/5 已知状态符合预期，165/165 初态均未达到插入几何条件。公开配置为双 ARX X5。 |
 | RoboTwin 2.0 | 官方 SAPIEN 渲染冒烟、PiPER URDF 关节跟踪、`press_stapler` 接触判定和 `place_object_stand` 放置判定 | 两次相同复位后八关节终态一致，6/6 接触及放置案例符合预期。 |
 
 外部基准尚无本策略的官方整任务得分。[基准运行状态](evidence/sim/external-status.json) · [官方判据测试](server/piper-pi05/sim/benchmark_checks.py)
+
+仓库已收录 10 个训练后的 Rank 32 适配器张量、归一化统计、192 维 RL Token、离线残差头和在线 TD3 演员。可按 SHA-256 逐文件核验。完整 Orbax 检查点保存在下方服务器路径。[模型文件与摘要](models/)
 
 ### 录像上的离线实验
 

@@ -1,0 +1,126 @@
+{
+  "MuJoCo": {
+    "base": {
+      "success": 0,
+      "n": 32,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "released": 32,
+      "median_steps": 1.0
+    },
+    "lora": {
+      "success": 0,
+      "n": 32,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "released": 14,
+      "median_steps": 50.0
+    },
+    "rl": {
+      "success": 0,
+      "n": 32,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "released": 14,
+      "median_steps": 50.0
+    },
+    "oracle": {
+      "success": 32,
+      "n": 32,
+      "ci": [
+        0.8928208017449346,
+        1
+      ],
+      "released": 0,
+      "median_steps": 5.0
+    },
+    "hold": {
+      "success": 0,
+      "n": 32,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "released": 0,
+      "median_steps": 50.0
+    },
+    "open": {
+      "success": 0,
+      "n": 32,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "released": 0,
+      "median_steps": 1.0
+    }
+  },
+  "SAPIEN": {
+    "base": {
+      "success": 0,
+      "n": 32,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "released": 32,
+      "median_steps": 1.0
+    },
+    "lora": {
+      "success": 0,
+      "n": 32,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "released": 13,
+      "median_steps": 50.0
+    },
+    "rl": {
+      "success": 0,
+      "n": 32,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "released": 11,
+      "median_steps": 50.0
+    },
+    "oracle": {
+      "success": 6,
+      "n": 32,
+      "ci": [
+        0.08889544689566137,
+        0.3530915520137545
+      ],
+      "released": 0,
+      "median_steps": 50.0
+    },
+    "hold": {
+      "success": 0,
+      "n": 32,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "released": 0,
+      "median_steps": 50.0
+    },
+    "open": {
+      "success": 0,
+      "n": 32,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "released": 0,
+      "median_steps": 1.0
+    }
+  }
+}
