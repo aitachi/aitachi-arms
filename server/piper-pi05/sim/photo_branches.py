@@ -37,7 +37,7 @@ def token(ref):
         a,x=ref.predict([obs(d,i) for i in ids],[r["seed"]]*3,ids.tolist(),True)
         h,mask=ref.last_features
         targets=np.stack([d["a"][np.minimum(i+np.arange(5),len(d["a"])-1),:6] for i in ids])
-        delta=(torch.as_tensor(targets-a[:,:,:6],device="cuda").mean(1)/cap).clamp(-1,1)
+        delta=(torch.as_tensor(targets-a[:,:,:6],device="cuda",dtype=torch.float32).mean(1)/cap).clamp(-1,1)
         samples.append((h.cpu().half(),mask.cpu(),x[:,192:].cpu(),delta.cpu()))
     batches=[torch.cat(s) for s in zip(*samples)]
     ref.token.train()
