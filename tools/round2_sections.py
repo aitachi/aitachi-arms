@@ -82,7 +82,7 @@ def blocks():
     return [
         ("round2","第二轮 · 100 组配对插接",[c["headline"],c["scope"],c["perf"],("08-round2-paired.png","图 8　100 组初态的插接成功率与 Wilson 95% 区间。"),c["pairs"],c["inference"]]),
         ("r2diagnosis","第二轮 · 提前松手与对孔后超时",[c["diagnose"],c["diag"],c["rule"],("09-round2-failures.png","图 9　失败回合的夹爪命令与轴向深度。点标示双片几何对孔。"),c["cases"]]),
-        ("r2cases","第二轮 · 双引擎失效分布",[c["interpretation"],c["dist"],("10-round2-replays.png","图 10　用记录命令重新运行 MuJoCo。每行依次显示初态和终态的主视角与腕部视角；终止原因及插深已逐步核验。"),"失败样例按机制选择首个符合条件的种子。完整各类失败数量见上表，包含符合成功标准的回合。"]),
+        ("r2cases","第二轮 · 双引擎失效分布",[c["interpretation"],c["dist"],"失败样例按机制选择首个符合条件的种子。完整各类失败数量见上表，包含符合成功标准的回合。"]),
         ("r2training","第二轮 · 阶段标注与成功示范回放",[c["phase"],c["phase_shift"],c["train"],"示范末端不足十步时以末命令补齐监督目标。TD3 以实际步数屏蔽终止后的奖励。真实录像按来源划分，物理引擎提供仿真成功标签。两组重新训练各使用一个模型随机种子。100 个配对初态衡量该检查点跨初态的表现，无法估计跨训练随机种子的方差。未执行四折真实录像交叉验证。各项改动同时引入，其单独贡献需要消融试验。","evidence/round2 保存逐步轨迹。字段依次为夹爪命令、执行后深度与径向误差、双片对孔、执行前深度与对孔标志、六轴命令。距离单位为米，关节角单位为弧度。"])]
 def sections(table,figure):
     from html import escape

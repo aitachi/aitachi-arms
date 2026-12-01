@@ -1,5 +1,7 @@
 # aitachi-arms
 
+![PiPER demo](figures/piper-demo.gif)
+
 PiPER 双相机插接实验。四条原始录制包含主视角、腕部视角、带时间戳的关节反馈和控制目标。实际任务由用户确认为将插头插入白色插排，训练提示为 `Insert the plug into the white power strip.`。
 
 ### 代码与复现材料
@@ -11,7 +13,7 @@ PiPER 双相机插接实验。四条原始录制包含主视角、腕部视角�
 | RL Token、TD3、MuJoCo 与 SAPIEN | [训练与仿真源码](server/piper-pi05/sim/) · [第二轮复现步骤](evidence/round2/README.md) |
 | 权重、逐回合证据、作图和报告 | [模型](models/) · [证据](evidence/) · [报告生成代码](tools/) · [HTML 与 PDF](reports/) |
 
-训练报告 HTML 内嵌 10 张 PNG，以便下载后离线查看。GitHub Languages 按纳入统计的文件字节数计算，这些图片的 Base64 文本也计入 HTML。
+训练报告 HTML 内嵌 7 张 PNG，以便下载后离线查看。GitHub Languages 按纳入统计的文件字节数计算，这些图片的 Base64 文本也计入 HTML。
 
 仓库公开了本项目脚本、模型适配器、策略头和评估记录。四条原始双相机录像、生成的完整图像数据库和完整 Orbax 检查点保存在训练服务器；公开仓库可以重绘结果，单独克隆后从原始录像重训还需取得这些录像及上游基座权重。OpenPI、LeRobot、RoboTwin 与 RoboDojo 的上游版本见 [源码版本](server/openpi05-setup/source-versions.txt) 和 [来源清单](references.md)。环境准备与镜像下载脚本保存在训练服务器。已验收运行环境使用 Python 3.12。训练恢复脚本含当次作业路径或进程号，复现以第二轮入口为准。
 
@@ -80,7 +82,6 @@ MuJoCo 中，新 LoRA 相对上一轮变化 +19 个百分点，局部增量 RL �
 | SAPIEN / 第二轮 RL · 绝对目标 | 3 | 75 | 22 | 0 | 0 | 0 | 0 |
 | SAPIEN / 第二轮 RL · 局部增量 | 100 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-![图 10　用记录命令重新运行 MuJoCo。每行依次显示初态和终态的主视角与腕部视角；终止原因及插深已逐步核验。](figures/10-round2-replays.png)
 
 失败样例按机制选择首个符合条件的种子。完整各类失败数量见上表，包含符合成功标准的回合。
 
@@ -115,7 +116,6 @@ evidence/round2 保存逐步轨迹。字段依次为夹爪命令、执行后深�
 
 ![配对仿真成功率与失败原因](figures/04-paired-insertion.png)
 
-![种子 1000 的主视角、腕部视角及几何控制器插入后画面](figures/05-fixture-views.png)
 
 在线 TD3 从离线残差演员初始化。24 个训练回合、904 个控制步产生 531 次双 critic 更新和 265 次演员更新。训练和评估种子互斥。保持原位和立即松开两个负控制均为 0/32。模型在本场景中尚未展现插入能力。场景使用简化刚体、固定持握和零重力近似，自由抓取、脱手后保持及实机插入仍待测量。[逐回合证据](evidence/sim/) · [在线演员权重](models/sim-td3.pt)
 
@@ -130,7 +130,6 @@ evidence/round2 保存逐步轨迹。字段依次为夹爪命令、执行后深�
 | RoboDojo `plug_in_charger` | 官方任务的深度、包含、朝向和双臂回位判据；165 个官方复位布局 | 5/5 已知状态符合预期，165/165 初态均未达到插入几何条件。公开配置为双 ARX X5。 |
 | RoboTwin 2.0 | 官方 SAPIEN 渲染冒烟、PiPER URDF 关节跟踪、`press_stapler` 接触判定和 `place_object_stand` 放置判定 | 两次相同复位后八关节终态一致，6/6 接触及放置案例符合预期。 |
 
-![Isaac Sim 实际渲染的充电头与白色插排初态](figures/07-robodojo-isaac.png)
 
 Isaac Sim 5.1 官方兼容性检查通过。RoboDojo 安装检查 14 项通过、3 项独立策略服务检查跳过、0 项失败。原生场景完成 50 次显式物理步进并输出 320×240 RGB。[安装检查](evidence/sim/dojo-install-check.json) · [物理步进与相机记录](evidence/sim/dojo-scene.json)
 

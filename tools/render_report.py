@@ -63,6 +63,11 @@ def render(settings, target):
     from round2_sections import sections as second_round
     html=html.replace('<section id="closed-loop">',second_round(table,embed_figure)+'<section id="closed-loop">')
     html=html.replace('</nav>','<a href="#round2">第二轮配对评估</a><a href="#r2diagnosis">失败定位</a></nav>')
+    photo_ready=(QA/"photo50/analysis.json").is_file()
+    if photo_ready:
+        from photo50_results import section
+        html=html.replace('<section id="round2">',section(table)+'<section id="round2">')
+        html=html.replace('</nav>','<a href="#photo50">照片校准与 50 条示范</a></nav>')
     assert "@@" not in html
     html_path = target.with_suffix(".html")
     pdf_path = target.with_suffix(".pdf")
@@ -72,8 +77,8 @@ def render(settings, target):
         page = browser.new_page(viewport={"width": 1200, "height": 900})
         page.goto(html_path.as_uri())
         page.evaluate("document.fonts.ready")
-        assert page.locator("section").count() == 16
-        assert page.locator("img").count() == 10
+        assert page.locator("section").count() == 16 + int(photo_ready)
+        assert page.locator("img").count() == 7
         assert page.eval_on_selector_all("img", "images => images.every(image => image.complete && image.naturalWidth > 0)")
         page.pdf(path=str(pdf_path), print_background=True, prefer_css_page_size=True,
                  display_header_footer=True, header_template="<div></div>",
