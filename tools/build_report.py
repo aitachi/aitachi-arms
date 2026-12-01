@@ -66,7 +66,7 @@ settings = {
         ("π₀.₅ GPU 冒烟", "通过", "HTTP 200，两次 WebSocket 返回有限的 10×7 动作。端到端 51.975 秒与 0.091 秒。"),
         ("40 版本数据", "通过", "逐行对齐核验，生成 40 个视觉版本和 1,811 个十步原始窗口。"),
         ("Rank 32 LoRA", "完成", "两组 200 步对照及一组 600 步续训，分别恢复检查点并验证。"),
-        ("GPU 持续计算", gpu_class, f'续训采样均值 {gpu["mean_gpu_utilization_percent"]:.1f}%。'),
+        ("第一轮 LoRA 算力", gpu_class, f'续训采样均值 {gpu["mean_gpu_utilization_percent"]:.1f}%。'),
         ("离线 RL Token", "完成", "冻结模型提取真实录像特征，完成 12 个 epoch 的重建训练及残差行为克隆。"),
         ("在线强化学习", "已运行", "24 个 MuJoCo 训练回合，531 次 critic 更新。闭环表报告独立评估种子上的结果。"),
     ],
@@ -84,4 +84,13 @@ settings = {
     "rlt_metrics": [bc_row("冻结 LoRA 参考动作", bc["reference"]), bc_row("RL Token + 离线残差行为克隆", bc["offline_residual_bc"])],
 }
 
+round2 = json.loads((PROJECT/"evidence/round2/analysis.json").read_text())
+def second_round_result(engine):
+    scores=round2["policies"][engine]
+    return "、".join(str(scores[m]["success"]) for m in ("base","lora","rl","local-rl"))
+settings["title"]="第二轮插接训练与双引擎配对验证"
+settings["summary"]=(f'第二轮在每个引擎使用 100 组共享初态。基座、第二轮 LoRA、绝对目标 RL、局部增量 RL 的成功数依次为 '
+                     f'MuJoCo {second_round_result("mujoco")}；SAPIEN {second_round_result("sapien")}。'
+                     '下文给出同初态的新旧策略比较、夹爪与六轴控制干预，以及逐种子的失败轨迹。')
+settings["status"].append(("第二轮配对评估","完成","两个引擎各 100 个独立种子，核验机器人关节及插排初态，收录新旧策略及 IK 控制。"))
 render(settings, PROJECT / "reports" / "aitachi-arms-training-report")

@@ -1,0 +1,30 @@
+[
+  {
+    "label": "Premature release",
+    "seed": 1002,
+    "policy": "old-lora",
+    "steps": 11,
+    "verified": true
+  },
+  {
+    "label": "Timeout / never fit",
+    "seed": 1000,
+    "policy": "old-lora",
+    "steps": 50,
+    "verified": true
+  },
+  {
+    "label": "Fit then timeout",
+    "seed": 1018,
+    "policy": "old-lora",
+    "steps": 50,
+    "verified": true
+  },
+  {
+    "label": "Stable insertion",
+    "seed": 2014,
+    "policy": "local-rl",
+    "steps": 8,
+    "verified": true
+  }
+]

@@ -15,6 +15,9 @@ ol,ul{padding-left:1.4em;margin:5px 0 12px}li{margin-bottom:4px}.muted{color:var
 .footnote{font-size:12px;color:var(--muted)}.flag{color:#84471a;font-weight:700}.verified{color:var(--accent);font-weight:700}
 figure{margin:11px 0;break-inside:avoid}figure img{display:block;width:100%;max-height:210px;object-fit:contain}figcaption{color:var(--muted);font-size:12px;margin-top:4px}
 .figure-plate img{max-height:none;object-fit:initial}.figure-plate{margin:17px 0}#external .figure-plate img{width:240px;height:auto;max-width:100%}
+#round2 .figure-plate img,#r2diagnosis .figure-plate img,#r2training .figure-plate img{width:100%;object-fit:contain}
+#round2 .figure-plate img{max-height:180px}#r2diagnosis .figure-plate img{max-height:230px}#r2training .figure-plate img{max-height:340px}#r2cases .figure-plate img{max-height:430px;width:100%;object-fit:contain}
+#round2 td,#round2 th,#r2diagnosis td,#r2diagnosis th{padding:4px 6px}
 @media(max-width:760px){main{padding:24px 16px 40px}h1{font-size:32px}.metrics{grid-template-columns:repeat(2,1fr)}table{font-size:12px}}
 @media print{@page{size:A4;margin:15mm 15mm 16mm}body{background:white;font-size:10.3pt;line-height:1.54}main{padding:0;max-width:none}nav{display:none}.mast{padding:14px 0 5px}h1{font-size:31pt}h2{font-size:20pt}.lede{font-size:11pt}h3{font-size:12pt}section{margin-top:19px}section:not(:first-of-type){break-before:page;border:0;padding-top:0}th,td{padding:5px 6px}thead,tr{break-inside:avoid}table{font-size:9.1pt}.metrics strong{font-size:17pt}pre{font-size:8pt}h1,h2,h3{break-after:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
@@ -27,7 +30,7 @@ figure{margin:11px 0;break-inside:avoid}figure img{display:block;width:100%;max-
 <div class="metrics"><div><strong>4</strong><small>独立原始录制</small></div><div><strong>1,985</strong><small>有效对齐帧</small></div><div><strong>40</strong><small>落盘视觉轨迹版本</small></div><div><strong>1,811</strong><small>原始十步动作窗</small></div></div>
 <aside><p>@@SUMMARY@@</p></aside>
 <table><thead><tr><th>阶段</th><th>状态</th><th>证据或放行条件</th></tr></thead><tbody>@@STATUS_ROWS@@</tbody></table>
-<h3>GPU 算力实测</h3><p>@@GPU_RESULT@@</p>
+<h3>第一轮 LoRA 算力实测</h3><p>@@GPU_RESULT@@</p>
 <p class="footnote">硬件为 NVIDIA RTX 4090 D（24 GB）和 Ubuntu 22.04。OpenPI 固定提交为 <code>215abfb217dbac7d5f1273282331b9b1866c0479</code>。权重选择为官方 π₀.₅-LIBERO，PiPER 适配结果需单独评估。<br><a href="https://github.com/Physical-Intelligence/openpi/tree/215abfb217dbac7d5f1273282331b9b1866c0479">OpenPI 源码与发布说明</a></p>
 </section>
 <section id="data">

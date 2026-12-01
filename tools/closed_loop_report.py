@@ -20,7 +20,7 @@ def sections(project,table,figure):
         ["RoboTwin · SAPIEN","官方渲染冒烟通过","加载官方 PiPER URDF，两次复位并跟踪 8 个关节目标；两次终态向量一致。"],
         ["RoboTwin · 接触与放置",f'{sum(r["passed"] for r in read("twin-tests.json"))} / 6 个案例符合预期',"三个 PhysX 接触案例检验 press_stapler；三个已知位姿和夹爪状态检验 place_object_stand。"]])
     return f"""
-<section id="closed-loop"><h2>闭环插接对照</h2>
+<section id="closed-loop"><h2>第一轮 · 32 组闭环插接对照</h2>
 <p>本轮验证已夹持插头后的近孔插入。基座、LoRA、离线残差和在线 TD3 使用相同的 32 组初态和相同的动作采样随机数。逐回合核验关节初值及插排的完整位姿。训练种子 0–23，评估种子 1000–1031。每回合最多 50 个 50 ms 控制步。</p>
 {trialtable}
 {figure("04-paired-insertion.png","图 4　同初态成功率及 95% 区间；右图分解提前松开和超时。")}

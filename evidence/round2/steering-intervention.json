@@ -1,0 +1,306 @@
+[
+  {
+    "policy": "old-lora",
+    "seed": 1000,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1001,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1003,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1004,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1009,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1010,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1011,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1013,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1015,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1016,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1018,
+    "eligible_step": 0,
+    "success": true,
+    "steps": 5,
+    "original_first_aligned_axial_change_m": -0.0040979858347369915
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1020,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1021,
+    "eligible_step": 0,
+    "success": true,
+    "steps": 5,
+    "original_first_aligned_axial_change_m": -0.004881387276876124
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1024,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1025,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1026,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1027,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1028,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-lora",
+    "seed": 1031,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1000,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1001,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1003,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1004,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1009,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1010,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1011,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1013,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1015,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1016,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1017,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1018,
+    "eligible_step": 0,
+    "success": true,
+    "steps": 5,
+    "original_first_aligned_axial_change_m": -0.004097616997098015
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1020,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1021,
+    "eligible_step": 0,
+    "success": true,
+    "steps": 5,
+    "original_first_aligned_axial_change_m": -0.00460920634081954
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1024,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1025,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1026,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1027,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  },
+  {
+    "policy": "old-rl",
+    "seed": 1028,
+    "eligible_step": null,
+    "success": false,
+    "steps": 50,
+    "original_first_aligned_axial_change_m": null
+  }
+]

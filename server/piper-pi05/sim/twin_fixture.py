@@ -78,10 +78,15 @@ def worker(urdf):
         pose=link.get_pose()
         R=Rot.from_quat(pose.q,scalar_first=True).as_matrix()
         return pose.p,R,pose.p+R[:,2]*.155
+    shared = {}
+    if os.environ.get("PIPER_INITIAL_POSES"):
+        import json
+        shared = {r["seed"]:r["initial"] for r in json.loads(Path(os.environ["PIPER_INITIAL_POSES"]).read_text())}
     class Env:
         def reset(self,seed):
             rng=np.random.default_rng(seed)
             q=np.r_[np.array([1.52,1.78,-1.12,.1,.90,-.09])+rng.uniform(-.025,.025,6),.013,.013]
+            if shared: arm.set_root_pose(sapien.Pose())
             arm.set_qpos(q);arm.set_qvel(np.zeros(8))
             for j,v in zip(joints,q): j.set_drive_target(float(v))
             self.grip=.026;self.hold=0;self.released=False
@@ -89,6 +94,17 @@ def worker(urdf):
             self.R=R@Rot.from_euler("z",rng.uniform(-.04,.04)).as_matrix()
             self.center=tip+self.R@rng.uniform([-.004,-.004,.009],[.004,.004,.018])
             quat=Rot.from_matrix(self.R).as_quat(scalar_first=True)
+            if shared:
+                # Register the whole robot/socket scene to the common world frame.
+                # This preserves the sampled tip-to-hole transform and all joint angles.
+                target=np.asarray(shared[seed])
+                align=Rot.from_quat(target[10:],scalar_first=True)*Rot.from_quat(quat,scalar_first=True).inv()
+                delta=target[7:10]-align.apply(self.center)
+                arm.set_root_pose(sapien.Pose(delta,align.as_quat(scalar_first=True)))
+                self.center=align.apply(self.center)+delta
+                self.R=align.as_matrix()@self.R
+                quat=Rot.from_matrix(self.R).as_quat(scalar_first=True)
+                if np.dot(quat,target[10:])<0: quat=-quat
             socket.set_pose(sapien.Pose(self.center,quat))
             return self.state().tolist()+self.center.tolist()+quat.tolist()
         def state(self): return np.r_[arm.get_qpos()[:6],self.grip].astype(np.float32)
