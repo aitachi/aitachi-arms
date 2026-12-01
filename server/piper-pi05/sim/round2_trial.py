@@ -196,7 +196,11 @@ else:
                 errors.append(policy.infer(sample)["actions"]-target)
             err=np.concatenate(errors).astype(float)
             norm=stats["actions"]
-            (root/"real-holdout.json").write_text(json.dumps(dict(n=len(errors),joint_rmse_rad=float(np.mean(err[:,:6]**2)**.5),gripper_mae_m=float(np.abs(err[:,6]).mean()),normalized_mae=float(np.mean(np.abs(err)*2/(np.array(norm.q99)-np.array(norm.q01)+1e-6)))))) 
+            metrics=dict(n=len(errors),
+                         joint_rmse_rad=float(np.mean(err[:,:6]**2)**.5),
+                         gripper_mae_m=float(np.abs(err[:,6]).mean()),
+                         normalized_mae=float(np.mean(np.abs(err)*2/(np.array(norm.q99)-np.array(norm.q01)+1e-6))))
+            (root/"real-holdout.json").write_text(json.dumps(metrics))
         for seed in seeds:
             if seed in completed:continue
             row,_=collect(seed)

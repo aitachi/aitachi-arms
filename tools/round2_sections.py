@@ -116,4 +116,3 @@ def update_readme():
         text=text.replace("## 实验结果",insert+"\n\n## 第一轮实验结果",1)
     path.write_text(text,encoding="utf8")
 if __name__=="__main__":update_readme()
-

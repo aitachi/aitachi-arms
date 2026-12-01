@@ -10,4 +10,3 @@
 训练和推理均沿用上一轮仅用三条训练录像估计的归一化统计。四个文件的 SHA-256 见同目录 `SHA256SUMS`。[归一化统计](../norm_stats.json) · [训练及推理代码](../../server/piper-pi05/sim/round2_trial.py)
 
 服务器完整 Orbax 检查点位于 `/root/autodl-tmp/aitachi-arms/checkpoints/pi05_piper_rank32/round2/399`。该目录含训练状态、参数和数据资产。部分参数分片位于系统盘 `/root/aitachi-round2-shards`，目录内使用符号链接；迁移完整检查点时需复制链接目标。仓库提供适配器和推理头。原始模型和下载方式见项目 README。[完整检查点的文件大小与摘要](../../evidence/round2/checkpoint-check.json)
-
