@@ -1,45 +1,45 @@
-# 通过 RL-token 强化学习的单臂精准任务执行
+# Single-Arm Precision Task Execution with RL-Token Reinforcement Learning
 
-![PiPER 单臂任务演示](figures/piper-demo.gif)
+![PiPER single-arm task demonstration](figures/piper-demo.gif)
 
-**中文** · [English](README.en.md)
+[中文](README.zh-CN.md) · **English**
 
-本项目研究一个具体问题：PiPER 单臂已经握住插头、靠近插孔时，能否利用双相机观测和关节反馈，稳定完成最后几毫米的对准与插入？以充电器插入白色插排为任务，OpenPI π0.5 提供参考动作，RL-token 将视觉与语言特征压缩为 192 维表示，供残差策略修正六轴关节指令。
+Once a PiPER arm has grasped a plug and brought it close to a socket, can two camera views and joint feedback guide the last few millimeters of insertion? This project studies that question using a charger and a white power strip. OpenPI π0.5 supplies reference actions. An RL-token compresses vision and language features into a 192-dimensional representation that a residual policy can use to adjust six joint commands.
 
-## 实验如何比较
+## What the experiments compare
 
-| 阶段 | 输入与方法 | 检验内容 |
+| Stage | Inputs and training | What it measures |
 | --- | --- | --- |
-| 参考策略 | 在 π0.5 上微调 rank-32 LoRA | 仅执行参考动作时的插接成功率 |
-| 强化学习 | 早期实验把 RL-token 提供给残差策略，在 MuJoCo 中进行在线 TD3 更新 | 离线动作误差与闭环执行结果 |
-| 最新 PPO 分支 | 冻结同一 LoRA，使用本体状态与参考动作，在线采样 128 个回合 | 奖励驱动的六轴修正 |
-| 最新 RL-token 分支 | 用同一批示范训练 token 编码器和动作头，结合重建损失与动作监督 | 视觉语言表示驱动的六轴修正 |
+| Reference policy | Rank-32 LoRA fine-tuning of π0.5 | Closed-loop success using the reference actions alone |
+| Reinforcement learning | Earlier experiments supplied the RL-token to a residual policy and ran online TD3 updates in MuJoCo | Offline action error and closed-loop execution |
+| Latest PPO branch | Frozen LoRA, proprioception and reference actions, with 128 online episodes | Six-joint corrections learned from rewards |
+| Latest RL-token branch | Token encoder and action head trained on the demonstrations with reconstruction and action losses | Six-joint corrections learned from vision-language features |
 
-最新的 PPO 与 RL-token 分支分别训练，两者均沿用 LoRA 的夹爪指令。相同测试种子对应相同初态和动作采样噪声。
+The latest PPO and RL-token branches train independently. Both inherit the LoRA gripper command. Each test seed fixes the initial scene and action-sampling noise across policies.
 
-## 照片校准与开放数据
+## Photo calibration and data
 
-以实物照片和钢尺估算插排及充电器外形，选取中排右侧双孔。MuJoCo 接触检查中，插片对准并插入 6 mm 时无碰撞；横移 2 mm 或偏航 12° 时触及孔壁。模型使用直通孔近似，保护门、内部簧片和插拔阻力尚待实测。
+Ruler photographs provide estimates of the charger and strip dimensions. The target is the right-hand pair of slots in the middle row. In MuJoCo, aligned blades at 6 mm depth made no contact. A 2 mm lateral offset or a 12° yaw produced contact with the fixture. The through-slot model approximates the opening. Shutters, internal spring contacts and insertion resistance still require physical measurements.
 
-用 IK 生成并回放了 **50 条近孔示范，共 269 帧，20 Hz**。每条均包含双视角 RGB、六轴关节与夹爪状态、绝对动作、时间戳、插深和终止标记。LoRA 从第二轮检查点续训 300 步。训练与评估使用互不重叠的种子。
+An inverse-kinematics controller generated **50 replay-verified near-socket demonstrations, totaling 269 frames at 20 Hz**. Each episode includes two RGB views, six joint positions and gripper opening, absolute action targets, timestamps, insertion depth and termination flags. LoRA continued from the second-round checkpoint for 300 steps. Training and evaluation use disjoint seeds.
 
-[LeRobot v2.1 数据集](evidence/photo50/lerobot-photo50.zip) · [逐回合 NPZ](evidence/photo50/mujoco-50.zip) · [样本清单与 SHA-256](evidence/photo50/manifest.json) · [校准检查](evidence/photo50/geometry.json)
+[LeRobot v2.1 dataset](evidence/photo50/lerobot-photo50.zip) · [Per-episode NPZ files](evidence/photo50/mujoco-50.zip) · [Episode manifest and SHA-256 hashes](evidence/photo50/manifest.json) · [Geometry checks](evidence/photo50/geometry.json)
 
-## 结果与适用范围
+## Results and scope
 
-成功要求保持抓握、两片同时对孔，并在 10–17 mm 插深范围内连续保持三个控制步。新留出集和回归集各有 100 个初态。视频用于展示任务，成功率来自仿真闭环评估。
+Success requires retaining the grasp and keeping both blades aligned at a depth of 10–17 mm for three consecutive control steps. The fresh holdout and regression sets each contain 100 initial states. The video illustrates the task. Reported success rates come from closed-loop simulation.
 
 <!-- photo50-metrics -->
 
-第二轮采用较早的几何。每个引擎各 100 个配对初态，LoRA 在 MuJoCo 成功 19 次、SAPIEN 成功 0 次，局部增量 RL 分别成功 1 次和 0 次。实机成功率仍待独立测量。[第二轮评估](evidence/round2/README.md)
+Round two used an earlier fixture. Across 100 paired initial states per engine, LoRA achieved 19 successes in MuJoCo and 0 in SAPIEN. The local residual RL policy achieved 1 and 0, respectively. Hardware success rates still require independent measurement. [Round-two evaluation](evidence/round2/README.md)
 
-## 代码、权重与复现
+## Code, weights and reproduction
 
-| 材料 | 入口 |
+| Material | Location |
 | --- | --- |
-| 照片校准、采集及训练顺序 | [实验协议](evidence/photo50/protocol.md) · [运行命令](evidence/photo50/reproduce.md) |
-| 策略实现 | [LoRA](server/piper-pi05/sim/round3_lora.py) · [PPO 与 RL-token](server/piper-pi05/sim/photo_branches.py) |
-| 权重与逐回合记录 | [本轮模型](models/photo50/) · [评估证据](evidence/photo50/) |
-| 研究记录 | [详细实验记录（中文）](EXPERIMENTS.zh-CN.md) · [PDF](reports/aitachi-arms-training-report.pdf) · [HTML](reports/aitachi-arms-training-report.html) · [上游来源](references.md) |
+| Calibration, collection and training order | [Experiment protocol](evidence/photo50/protocol.md) · [Commands](evidence/photo50/reproduce.md) |
+| Policy implementation | [LoRA](server/piper-pi05/sim/round3_lora.py) · [PPO and RL-token](server/piper-pi05/sim/photo_branches.py) |
+| Weights and episode records | [Models](models/photo50/) · [Evaluation evidence](evidence/photo50/) |
+| Research record | [Detailed experiment history in Chinese](EXPERIMENTS.zh-CN.md) · [PDF](reports/aitachi-arms-training-report.pdf) · [HTML](reports/aitachi-arms-training-report.html) · [Upstream sources](references.md) |
 
-复现推理需要匹配的 OpenPI 基座、归一化统计和适配器。四条原始实机录像及完整 Orbax 检查点保存在训练服务器。
+Inference requires the matching OpenPI base weights, normalization statistics and adapter. The four original hardware recordings and full Orbax checkpoints are held on the training server.
