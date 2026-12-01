@@ -18,6 +18,9 @@ def vec(values):
     return " ".join(str(float(x)) for x in values)
 
 
+import photo_fixture as photo
+PHOTO=os.environ.get("PIPER_FIXTURE")=="photo-v1"
+
 def model():
     root = E.fromstring('<mujoco><compiler angle="radian" autolimits="true"/><option timestep=".002" gravity="0 0 0" integrator="implicitfast"/><worldbody><light pos="0 0 1.4"/><geom type="plane" size="1 1 .02" pos="0 0 -.15" rgba=".28 .33 .36 1"/></worldbody><actuator/></mujoco>')
     world = root.find("worldbody")
@@ -35,13 +38,17 @@ def model():
         E.SubElement(parent,"joint",name=joint["name"],axis=joint["axis"],range=limits["lower"]+" "+limits["upper"],damping="2")
         E.SubElement(root.find("actuator"),"position",joint=joint["name"],kp="180",kv="8")
     E.SubElement(parent,"camera",name="wrist",pos=".00 -.065 .035",xyaxes="1 0 0 0 -.84 .54",fovy="83")
-    E.SubElement(parent,"geom",type="box",pos="0 0 .127",size=".019 .012 .012",rgba=".06 .06 .07 1")
-    for x in [-.008,.008]:
-        E.SubElement(parent,"geom",name="pin"+str(x),type="box",pos=vec([x,0,.147]),size=".002 .003 .008",rgba=".72 .59 .3 1")
+    if PHOTO:
+        for pos,size,color in photo.plug():
+            E.SubElement(parent,"geom",type="box",pos=vec(pos),size=vec(np.array(size)/2),rgba=color)
+    else:
+        E.SubElement(parent,"geom",type="box",pos="0 0 .127",size=".019 .012 .012",rgba=".06 .06 .07 1")
+        for x in [-.008,.008]:
+            E.SubElement(parent,"geom",name="pin"+str(x),type="box",pos=vec([x,0,.147]),size=".002 .003 .008",rgba=".72 .59 .3 1")
     E.SubElement(parent,"site",name="tip",pos="0 0 .155",size=".001")
     socket=E.SubElement(world,"body",name="socket",mocap="true")
     # Construct a slab with two rectangular through-slots, rather than intersecting solid collision boxes.
-    for x0,x1,y0,y1 in [(-.06,.06,-.028,-.0045),(-.06,.06,.0045,.028),(-.06,-.0115,-.0045,.0045),(-.0045,.0045,-.0045,.0045),(.0115,.06,-.0045,.0045)]:
+    for x0,x1,y0,y1 in photo.panels() if PHOTO else [(-.06,.06,-.028,-.0045),(-.06,.06,.0045,.028),(-.06,-.0115,-.0045,.0045),(-.0045,.0045,-.0045,.0045),(.0115,.06,-.0045,.0045)]:
         E.SubElement(socket,"geom",type="box",pos=vec([(x0+x1)/2,(y0+y1)/2,.0075]),size=vec([(x1-x0)/2,(y1-y0)/2,.0075]),rgba=".95 .95 .91 1")
     return mj.MjModel.from_xml_string(E.tostring(root,encoding="unicode"))
 
@@ -77,6 +84,7 @@ class Fixture:
     def metrics(self):
         local=self.R.T@(self.d.site_xpos[self.tip]-self.center)
         orientation=self.R.T@self.d.site_xmat[self.tip].reshape(3,3)
+        if PHOTO:return float(local[2]),float(np.linalg.norm(local[:2])),photo.fits(local,orientation)
         # Both rectangular blade corners must fit their assigned apertures.
         corners=np.array([[x+dx,dy,0] for x in [-.008,.008] for dx in [-.002,.002] for dy in [-.003,.003]])
         pts=corners@orientation.T+local

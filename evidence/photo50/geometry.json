@@ -1,0 +1,1 @@
+{"profile": "photo-v1", "panel_boxes": 161, "tests": [{"offset_mm": 0, "yaw_deg": 0, "contacts": 0, "fits": true, "depth_mm": 5.999999999999995}, {"offset_mm": 2.0, "yaw_deg": 0, "contacts": 8, "fits": false, "depth_mm": 5.999999999999996}, {"offset_mm": 0, "yaw_deg": 12, "contacts": 16, "fits": false, "depth_mm": 5.999999999999994}]}

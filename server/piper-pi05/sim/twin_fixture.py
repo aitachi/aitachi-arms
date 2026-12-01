@@ -5,6 +5,9 @@ import subprocess
 import sys
 from pathlib import Path
 
+import photo_fixture as photo
+PHOTO=os.environ.get("PIPER_FIXTURE")=="photo-v1"
+
 class TwinClient:
     def __init__(self):
         self.p=subprocess.Popen([os.environ["TWIN_PYTHON"],__file__,"worker",os.environ["TWIN_URDF"]],stdin=subprocess.PIPE,stdout=subprocess.PIPE)
@@ -34,7 +37,7 @@ def worker(urdf):
         if name and not name.startswith("package:"):
             mesh.set("filename",str((urdf.parent/name).resolve()))
     plug=ET.SubElement(root.getroot(),"link",name="diagnostic_plug")
-    for xyz,size,color in [([0,0,.127],[.038,.024,.024],".07 .07 .08 1"),([-.008,0,.147],[.004,.006,.016],".7 .6 .35 1"),([.008,0,.147],[.004,.006,.016],".7 .6 .35 1")]:
+    for xyz,size,color in photo.plug() if PHOTO else [([0,0,.127],[.038,.024,.024],".07 .07 .08 1"),([-.008,0,.147],[.004,.006,.016],".7 .6 .35 1"),([.008,0,.147],[.004,.006,.016],".7 .6 .35 1")]:
         for kind in ["visual","collision"]:
             part=ET.SubElement(plug,kind)
             ET.SubElement(part,"origin",xyz=" ".join(map(str,xyz)))
@@ -56,7 +59,7 @@ def worker(urdf):
     link=links["diagnostic_plug"]
     for j in joints: j.set_drive_properties(180,8)
     builder=scene.create_actor_builder()
-    for x0,x1,y0,y1 in [(-.06,.06,-.028,-.0045),(-.06,.06,.0045,.028),(-.06,-.0115,-.0045,.0045),(-.0045,.0045,-.0045,.0045),(.0115,.06,-.0045,.0045)]:
+    for x0,x1,y0,y1 in photo.panels() if PHOTO else [(-.06,.06,-.028,-.0045),(-.06,.06,.0045,.028),(-.06,-.0115,-.0045,.0045),(-.0045,.0045,-.0045,.0045),(.0115,.06,-.0045,.0045)]:
         pose=sapien.Pose([(x0+x1)/2,(y0+y1)/2,.0075])
         size=[(x1-x0)/2,(y1-y0)/2,.0075]
         builder.add_box_collision(pose,half_size=size)
@@ -107,10 +110,14 @@ def worker(urdf):
                 if np.dot(quat,target[10:])<0: quat=-quat
             socket.set_pose(sapien.Pose(self.center,quat))
             return self.state().tolist()+self.center.tolist()+quat.tolist()
+        def shift_socket_for_audit(self,local_offset):
+            self.center=self.center+self.R@np.asarray(local_offset)
+            socket.set_pose(sapien.Pose(self.center,Rot.from_matrix(self.R).as_quat(scalar_first=True)))
         def state(self): return np.r_[arm.get_qpos()[:6],self.grip].astype(np.float32)
         def metrics(self):
             _,R,tip=frame()
             local=self.R.T@(tip-self.center)
+            if PHOTO:return float(local[2]),float(np.linalg.norm(local[:2])),photo.fits(local,self.R.T@R)
             corners=np.array([[x+dx,dy,0] for x in [-.008,.008] for dx in [-.002,.002] for dy in [-.003,.003]])
             off=(corners@(self.R.T@R).T+local)[:,:2]-np.array([[-.008,0]]*4+[[.008,0]]*4)
             return float(local[2]),float(np.linalg.norm(local[:2])),bool((np.abs(off)<[.0035,.0045]).all())

@@ -1,0 +1,375 @@
+{
+  "task": "Insert the plug into the white power strip.",
+  "geometry": "photo-v1",
+  "frequency_hz": 20,
+  "images": "base,wrist RGB uint8 HWC 224x224",
+  "state_action": "six joint positions rad,gripper opening m; absolute targets",
+  "depth_units": "m",
+  "episode_terminal": "3 consecutive steps at depth 10-17 mm, aligned and grasp retained",
+  "episodes": [
+    {
+      "seed": 7000,
+      "file": "demo-mujoco-7000.npz",
+      "frames": 6,
+      "final_depth_mm": 11.992724740877277,
+      "sha256": "45c26f2fc42db000b36f4115215e0d633d951def28b0dbd9e7b03347e3afdffc"
+    },
+    {
+      "seed": 7001,
+      "file": "demo-mujoco-7001.npz",
+      "frames": 5,
+      "final_depth_mm": 11.965955029068452,
+      "sha256": "e21d22005be1d1a588b875cfa1df3aee8acf363fc22da71c20fa8f91e1427075"
+    },
+    {
+      "seed": 7002,
+      "file": "demo-mujoco-7002.npz",
+      "frames": 6,
+      "final_depth_mm": 11.992839346357242,
+      "sha256": "395b62d609f9af9d3b275842e8c5463edb1887b8cfc591f73e9a5510e7b6be91"
+    },
+    {
+      "seed": 7003,
+      "file": "demo-mujoco-7003.npz",
+      "frames": 5,
+      "final_depth_mm": 11.932538586488384,
+      "sha256": "b6f6a83cad4739acf4498041b869a4b73be2047d7304cb434efe07aa7be00efc"
+    },
+    {
+      "seed": 7005,
+      "file": "demo-mujoco-7005.npz",
+      "frames": 5,
+      "final_depth_mm": 11.963255021309275,
+      "sha256": "58f9e058d148fdbb0bc0d833a55efd836603215994f10b7d148c835f7d5b63a7"
+    },
+    {
+      "seed": 7006,
+      "file": "demo-mujoco-7006.npz",
+      "frames": 5,
+      "final_depth_mm": 11.954945725205581,
+      "sha256": "e13e9751f415d56af8283d51677f9fe3afea709e37a8f4b231672e8732b0e301"
+    },
+    {
+      "seed": 7007,
+      "file": "demo-mujoco-7007.npz",
+      "frames": 5,
+      "final_depth_mm": 11.975410886868383,
+      "sha256": "63bc2cc37cccd800ddda6368370faadc7be375f2d27043d15b88ab7cbaadc5ec"
+    },
+    {
+      "seed": 7008,
+      "file": "demo-mujoco-7008.npz",
+      "frames": 6,
+      "final_depth_mm": 11.993171652330853,
+      "sha256": "580f67eda9c00f15913198cd6c0592ae77c5309df300eeefff1d55d88da2a547"
+    },
+    {
+      "seed": 7009,
+      "file": "demo-mujoco-7009.npz",
+      "frames": 5,
+      "final_depth_mm": 11.943684159073674,
+      "sha256": "96d654938d86392a9ff2165e3311a3e67b2b19c5eff00cf6866c26908b84e3c9"
+    },
+    {
+      "seed": 7010,
+      "file": "demo-mujoco-7010.npz",
+      "frames": 6,
+      "final_depth_mm": 11.990230082411728,
+      "sha256": "e2703206153aaae5d6ec1ee70572fcb8bfdd40e8e748027258f9832ff3426978"
+    },
+    {
+      "seed": 7011,
+      "file": "demo-mujoco-7011.npz",
+      "frames": 6,
+      "final_depth_mm": 11.995617894752549,
+      "sha256": "0925a8060fba3da8956ff3974eab015f0119b67e9970dd585cdbbe9d045fbbda"
+    },
+    {
+      "seed": 7012,
+      "file": "demo-mujoco-7012.npz",
+      "frames": 5,
+      "final_depth_mm": 11.942707263622442,
+      "sha256": "a89a689bf76b0a8adf28da8b88b9ee03d950546a4928a3ea5d7c4804eb7ef096"
+    },
+    {
+      "seed": 7013,
+      "file": "demo-mujoco-7013.npz",
+      "frames": 6,
+      "final_depth_mm": 11.995945754741397,
+      "sha256": "c65f1b76f1ce674667659ffb2601650ddd716b0d03edbefdb34ed80069e6e264"
+    },
+    {
+      "seed": 7014,
+      "file": "demo-mujoco-7014.npz",
+      "frames": 6,
+      "final_depth_mm": 11.992670647830968,
+      "sha256": "25716924fce8e3c792d0b03c32b2beb427c5253ce171ac4ffadf831d89bb840a"
+    },
+    {
+      "seed": 7015,
+      "file": "demo-mujoco-7015.npz",
+      "frames": 6,
+      "final_depth_mm": 11.992280652803892,
+      "sha256": "df54196561ac7d5f00429adf1884eb069a86b894af20f9776212be5a1ad5af71"
+    },
+    {
+      "seed": 7016,
+      "file": "demo-mujoco-7016.npz",
+      "frames": 6,
+      "final_depth_mm": 11.98875685822214,
+      "sha256": "842e5bad2dd9146ddb420697a3c84265cf65a234687b6d5f8059fc4b396f0b57"
+    },
+    {
+      "seed": 7017,
+      "file": "demo-mujoco-7017.npz",
+      "frames": 6,
+      "final_depth_mm": 11.990879759166523,
+      "sha256": "fe749f4f2e520f357ba6b437c9d0fe1a73033ed548d20ece728d721a9c7be6e1"
+    },
+    {
+      "seed": 7018,
+      "file": "demo-mujoco-7018.npz",
+      "frames": 5,
+      "final_depth_mm": 11.922063649598583,
+      "sha256": "15e60fa31691f9079275ea6f71df230dab8404679ea51cc20608f69fe1baf077"
+    },
+    {
+      "seed": 7019,
+      "file": "demo-mujoco-7019.npz",
+      "frames": 5,
+      "final_depth_mm": 11.950003611265657,
+      "sha256": "ff3ab3ae86811cfe4770304deb7da12ca1e752d2c2a06ee753ac5643731e08e8"
+    },
+    {
+      "seed": 7020,
+      "file": "demo-mujoco-7020.npz",
+      "frames": 5,
+      "final_depth_mm": 11.95141026306679,
+      "sha256": "89a0648f0618a2901870f9d67237a0749b1f8caef57d7122f5563eab018dcea8"
+    },
+    {
+      "seed": 7021,
+      "file": "demo-mujoco-7021.npz",
+      "frames": 5,
+      "final_depth_mm": 11.960853312288831,
+      "sha256": "4ae479df8ddfe708f74c19a9edc1dd81f332477c5cf785c8d4c3f0fd101f2e10"
+    },
+    {
+      "seed": 7022,
+      "file": "demo-mujoco-7022.npz",
+      "frames": 6,
+      "final_depth_mm": 12.000839435941732,
+      "sha256": "f154745ddfc5f40ade61b83e90509624a5d51baa69e37e4a0335a9e2465ef2e9"
+    },
+    {
+      "seed": 7023,
+      "file": "demo-mujoco-7023.npz",
+      "frames": 6,
+      "final_depth_mm": 11.990310251911751,
+      "sha256": "a442a91b1f0c621a0eb8ac004e8c8e1fd352478e0979bbfef077694cc8dcc2a4"
+    },
+    {
+      "seed": 7025,
+      "file": "demo-mujoco-7025.npz",
+      "frames": 5,
+      "final_depth_mm": 11.9433737293807,
+      "sha256": "e909aeac78104dbdafa26d63466f6516294b9a54affdd2d71e43178e8877a671"
+    },
+    {
+      "seed": 7026,
+      "file": "demo-mujoco-7026.npz",
+      "frames": 5,
+      "final_depth_mm": 11.976832778221095,
+      "sha256": "8cdd35238bff3278972014ae8b885dcf3a62cc26779f84059a248dfc3d148f3c"
+    },
+    {
+      "seed": 7027,
+      "file": "demo-mujoco-7027.npz",
+      "frames": 5,
+      "final_depth_mm": 11.916779516458831,
+      "sha256": "3b8d08bcada8ffd463452ef0a0c94cdf06a83d0adcad770c4cbdb68a7713192a"
+    },
+    {
+      "seed": 7028,
+      "file": "demo-mujoco-7028.npz",
+      "frames": 6,
+      "final_depth_mm": 11.99344137401174,
+      "sha256": "726f2115a20288fbba35bed7667977285084c28f59eabd7a10026d8e5b271064"
+    },
+    {
+      "seed": 7029,
+      "file": "demo-mujoco-7029.npz",
+      "frames": 6,
+      "final_depth_mm": 11.997185591345538,
+      "sha256": "086a8350cbb18c48263cbe5099e8dc79e2363a2d354106b5bfdcc13c3a4f0483"
+    },
+    {
+      "seed": 7030,
+      "file": "demo-mujoco-7030.npz",
+      "frames": 6,
+      "final_depth_mm": 11.99060355710449,
+      "sha256": "96d32ae2488162ed7d1493e6df8894a982ef541fff5e2c50e1bc3db9eb9a47e4"
+    },
+    {
+      "seed": 7031,
+      "file": "demo-mujoco-7031.npz",
+      "frames": 5,
+      "final_depth_mm": 11.962958681671145,
+      "sha256": "f29dbe3e2c520c41924b4a2b59aa1a9654214e678e08cdf22844c0e4d9112d0c"
+    },
+    {
+      "seed": 7032,
+      "file": "demo-mujoco-7032.npz",
+      "frames": 5,
+      "final_depth_mm": 11.984269723489366,
+      "sha256": "b6fba87bc5a287a774b92095ab2530f8ea14bf7ceca9f9f767c03a59e6edc72d"
+    },
+    {
+      "seed": 7033,
+      "file": "demo-mujoco-7033.npz",
+      "frames": 5,
+      "final_depth_mm": 11.946779783671046,
+      "sha256": "5dd4301fd5b531678cf220ad99a7a3eccd11eacf88eeba2a93c20a672ba9ff6e"
+    },
+    {
+      "seed": 7034,
+      "file": "demo-mujoco-7034.npz",
+      "frames": 6,
+      "final_depth_mm": 11.987071840404994,
+      "sha256": "3bd9bb248b07fdbbd7cc604fde852b1e6b1d03f65c5bfcc0e3c1292c68d00045"
+    },
+    {
+      "seed": 7035,
+      "file": "demo-mujoco-7035.npz",
+      "frames": 5,
+      "final_depth_mm": 11.961457791915072,
+      "sha256": "9076ffac967738c84ed8f4c9aa04c56961d89333e2e388975f31ea7ea5cc678a"
+    },
+    {
+      "seed": 7036,
+      "file": "demo-mujoco-7036.npz",
+      "frames": 5,
+      "final_depth_mm": 11.94734619074201,
+      "sha256": "ed1baf088388a7c77cb65fec6c66762dd2567a247e6918b3c799aaaddcbca26b"
+    },
+    {
+      "seed": 7037,
+      "file": "demo-mujoco-7037.npz",
+      "frames": 5,
+      "final_depth_mm": 11.931691211469564,
+      "sha256": "b2390381d5307868a2216f43f0768bac824c0eb573b35562ee23bbc348ea809b"
+    },
+    {
+      "seed": 7038,
+      "file": "demo-mujoco-7038.npz",
+      "frames": 6,
+      "final_depth_mm": 11.998559815997888,
+      "sha256": "34f5e793de3e90977bddfaf48ad60ac1e67dab114c2645299361407a898507fd"
+    },
+    {
+      "seed": 7039,
+      "file": "demo-mujoco-7039.npz",
+      "frames": 5,
+      "final_depth_mm": 11.947515567475488,
+      "sha256": "e3502ad0c6c2342dd51e00f56e85b4814bb1579870004b5a93389c715a6a4a00"
+    },
+    {
+      "seed": 7040,
+      "file": "demo-mujoco-7040.npz",
+      "frames": 5,
+      "final_depth_mm": 11.954996563694191,
+      "sha256": "b045806465dad1605911f96ae41bd2ec72b67c589469a937bdbe48f1619fceba"
+    },
+    {
+      "seed": 7041,
+      "file": "demo-mujoco-7041.npz",
+      "frames": 5,
+      "final_depth_mm": 11.961838778321543,
+      "sha256": "62f166bbdda56daaeb4e169238e7f358ad88bcd9ff9c7ea1ec03d65d202bd7a4"
+    },
+    {
+      "seed": 7042,
+      "file": "demo-mujoco-7042.npz",
+      "frames": 6,
+      "final_depth_mm": 11.99786323514966,
+      "sha256": "5684bb58d9dbc9d975f85027409bfc062347d4868b6a050feb7725d3e2b4a4e3"
+    },
+    {
+      "seed": 7043,
+      "file": "demo-mujoco-7043.npz",
+      "frames": 5,
+      "final_depth_mm": 11.950786782534788,
+      "sha256": "aad6a59b92e9703942841415758d9eae01e0321db4817d1aa9efd1e9d34bb516"
+    },
+    {
+      "seed": 7044,
+      "file": "demo-mujoco-7044.npz",
+      "frames": 6,
+      "final_depth_mm": 11.996495550518738,
+      "sha256": "c7631351e3aa73056710efd2bcada8b38b95e6a4d2052b52107adbed770954b4"
+    },
+    {
+      "seed": 7045,
+      "file": "demo-mujoco-7045.npz",
+      "frames": 5,
+      "final_depth_mm": 11.943143955185704,
+      "sha256": "9a925813d4c9a0ba0630c2821585fa9a0ac9df9d6bc31a0a5edcd6164c00f386"
+    },
+    {
+      "seed": 7046,
+      "file": "demo-mujoco-7046.npz",
+      "frames": 5,
+      "final_depth_mm": 11.944731398750019,
+      "sha256": "8d8c6c5102246916818542b11dfaa51c86408abf2b558e72cb44812626ec4da9"
+    },
+    {
+      "seed": 7047,
+      "file": "demo-mujoco-7047.npz",
+      "frames": 5,
+      "final_depth_mm": 11.91997511828212,
+      "sha256": "5d8d04cd947ad1b8df37e6b68e70f2f27af6e5ac8e02498740aec111c89e8b45"
+    },
+    {
+      "seed": 7048,
+      "file": "demo-mujoco-7048.npz",
+      "frames": 5,
+      "final_depth_mm": 11.96273832303838,
+      "sha256": "a23478520b48ead5d72671960b37add9f74782fa5a228fd8a810dfa56f23c969"
+    },
+    {
+      "seed": 7049,
+      "file": "demo-mujoco-7049.npz",
+      "frames": 5,
+      "final_depth_mm": 11.975120480681674,
+      "sha256": "73522bb0dd718b7e6c84228b72d85c32d6b7c12f8afcf33c14a13d655a3e3223"
+    },
+    {
+      "seed": 7050,
+      "file": "demo-mujoco-7050.npz",
+      "frames": 5,
+      "final_depth_mm": 11.968874286591422,
+      "sha256": "c7f042b945050e836a85f8fc2e859972a313ee2cd23626231d73a46f681453a2"
+    },
+    {
+      "seed": 7051,
+      "file": "demo-mujoco-7051.npz",
+      "frames": 5,
+      "final_depth_mm": 11.920126668769889,
+      "sha256": "61d3d54d566e33984578778c5ad2925fcc18024a01da3e96524500c04644d359"
+    }
+  ],
+  "ppo_seeds": [
+    8000,
+    8127
+  ],
+  "test_seeds": [
+    [
+      2000,
+      2099
+    ],
+    [
+      9000,
+      9099
+    ]
+  ]
+}
