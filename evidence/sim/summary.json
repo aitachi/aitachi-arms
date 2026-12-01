@@ -1,0 +1,83 @@
+{
+  "policies": {
+    "base": {
+      "n": 32,
+      "success": 0,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "median_steps": 1.0,
+      "released": 32,
+      "timeout": 0,
+      "median_final_depth_mm": -18.00422120873643
+    },
+    "lora": {
+      "n": 32,
+      "success": 0,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "median_steps": 50.0,
+      "released": 14,
+      "timeout": 18,
+      "median_final_depth_mm": -99.49469066987704
+    },
+    "bc": {
+      "n": 32,
+      "success": 0,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "median_steps": 50.0,
+      "released": 11,
+      "timeout": 21,
+      "median_final_depth_mm": -101.5666557041555
+    },
+    "rl": {
+      "n": 32,
+      "success": 0,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "median_steps": 50.0,
+      "released": 14,
+      "timeout": 18,
+      "median_final_depth_mm": -62.899663583824264
+    },
+    "oracle": {
+      "n": 32,
+      "success": 32,
+      "ci": [
+        0.8928208017449346,
+        1
+      ],
+      "median_steps": 5.0
+    },
+    "hold": {
+      "n": 32,
+      "success": 0,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "median_steps": 50.0
+    },
+    "open": {
+      "n": 32,
+      "success": 0,
+      "ci": [
+        0,
+        0.10717919825506533
+      ],
+      "median_steps": 1.0
+    }
+  },
+  "train_episodes": 24,
+  "train_steps": 904,
+  "critic_updates": 531,
+  "actor_updates": 265
+}

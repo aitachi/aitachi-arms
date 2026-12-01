@@ -1,0 +1,1157 @@
+[
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_0.json",
+    "xy_distance_m": 0.4981213198220626,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_1.json",
+    "xy_distance_m": 0.5200123978587972,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_10.json",
+    "xy_distance_m": 0.4259813073946533,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_11.json",
+    "xy_distance_m": 0.1946999920390918,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_12.json",
+    "xy_distance_m": 0.5251639819982726,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_13.json",
+    "xy_distance_m": 0.5951499961283762,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_14.json",
+    "xy_distance_m": 0.4795485861980012,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_15.json",
+    "xy_distance_m": 0.2025080256972237,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_16.json",
+    "xy_distance_m": 0.45476590885172524,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_17.json",
+    "xy_distance_m": 0.4040595174116459,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_18.json",
+    "xy_distance_m": 0.6800783857939409,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_19.json",
+    "xy_distance_m": 0.09965023832830276,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_2.json",
+    "xy_distance_m": 0.7422939311259887,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_20.json",
+    "xy_distance_m": 0.6330105614048481,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_21.json",
+    "xy_distance_m": 0.46734331201621093,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_22.json",
+    "xy_distance_m": 0.6481035509780032,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_23.json",
+    "xy_distance_m": 0.5814187113162576,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_24.json",
+    "xy_distance_m": 0.16985392996612617,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_25.json",
+    "xy_distance_m": 0.5190704491562463,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_26.json",
+    "xy_distance_m": 0.6033040752371988,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_27.json",
+    "xy_distance_m": 0.41510922452869864,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_28.json",
+    "xy_distance_m": 0.6016440393374993,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_29.json",
+    "xy_distance_m": 0.5443989234196898,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_3.json",
+    "xy_distance_m": 0.11366781787758162,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_30.json",
+    "xy_distance_m": 0.5334517293813227,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_31.json",
+    "xy_distance_m": 0.623363944390815,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_32.json",
+    "xy_distance_m": 0.5724903499206879,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_33.json",
+    "xy_distance_m": 0.2086643810345005,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_34.json",
+    "xy_distance_m": 0.3060595846779015,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_35.json",
+    "xy_distance_m": 0.41876412202803,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_36.json",
+    "xy_distance_m": 0.5223568292517698,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_37.json",
+    "xy_distance_m": 0.37922638665005737,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_38.json",
+    "xy_distance_m": 0.21042432675073752,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_39.json",
+    "xy_distance_m": 0.10919887677787567,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_4.json",
+    "xy_distance_m": 0.626497520207397,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_40.json",
+    "xy_distance_m": 0.17867040082814958,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_41.json",
+    "xy_distance_m": 0.13903035181767834,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_42.json",
+    "xy_distance_m": 0.48840673150987013,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_43.json",
+    "xy_distance_m": 0.24585346743441416,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_44.json",
+    "xy_distance_m": 0.4769722533711795,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_45.json",
+    "xy_distance_m": 0.1669471842810425,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_46.json",
+    "xy_distance_m": 0.5036400217943511,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_47.json",
+    "xy_distance_m": 0.11121493563055201,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_48.json",
+    "xy_distance_m": 0.26774478903613036,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_49.json",
+    "xy_distance_m": 0.574021781382705,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_5.json",
+    "xy_distance_m": 0.16912314134788697,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_50.json",
+    "xy_distance_m": 0.16878060741386125,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_51.json",
+    "xy_distance_m": 0.42234302002908203,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_52.json",
+    "xy_distance_m": 0.4765829480761135,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_53.json",
+    "xy_distance_m": 0.618090799072676,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_54.json",
+    "xy_distance_m": 0.39323759297114386,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_6.json",
+    "xy_distance_m": 0.5273421813391831,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_7.json",
+    "xy_distance_m": 0.11942553248801756,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_8.json",
+    "xy_distance_m": 0.4329184995705083,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_9.json",
+    "xy_distance_m": 0.20106082548476642,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_0.json",
+    "xy_distance_m": 0.5503862292093462,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_1.json",
+    "xy_distance_m": 0.12623001184109273,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_10.json",
+    "xy_distance_m": 0.21339598758285022,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_11.json",
+    "xy_distance_m": 0.14202365197460037,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_12.json",
+    "xy_distance_m": 0.5632242793246204,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_13.json",
+    "xy_distance_m": 0.17335275642198564,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_14.json",
+    "xy_distance_m": 0.39861757021655503,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_15.json",
+    "xy_distance_m": 0.41799775508298165,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_16.json",
+    "xy_distance_m": 0.21861918096858052,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_17.json",
+    "xy_distance_m": 0.5636523583352481,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_18.json",
+    "xy_distance_m": 0.5556372445911429,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_19.json",
+    "xy_distance_m": 0.4814010293684212,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_2.json",
+    "xy_distance_m": 0.5566708777813791,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_20.json",
+    "xy_distance_m": 0.671176716212406,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_21.json",
+    "xy_distance_m": 0.5730138366636535,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_22.json",
+    "xy_distance_m": 0.5350344591195321,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_23.json",
+    "xy_distance_m": 0.6280878998844408,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_24.json",
+    "xy_distance_m": 0.268610343855715,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_25.json",
+    "xy_distance_m": 0.23699902772555131,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_26.json",
+    "xy_distance_m": 0.46329456853384976,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_27.json",
+    "xy_distance_m": 0.4331244709750332,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_28.json",
+    "xy_distance_m": 0.47252970197089944,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_29.json",
+    "xy_distance_m": 0.6986441883052705,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_3.json",
+    "xy_distance_m": 0.46636287536561466,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_30.json",
+    "xy_distance_m": 0.5961229157831588,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_31.json",
+    "xy_distance_m": 0.6543140214323426,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_32.json",
+    "xy_distance_m": 0.5634691121988288,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_33.json",
+    "xy_distance_m": 0.5860572526455244,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_34.json",
+    "xy_distance_m": 0.6055395147250636,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_35.json",
+    "xy_distance_m": 0.5885090888553224,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_36.json",
+    "xy_distance_m": 0.5350941551014413,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_37.json",
+    "xy_distance_m": 0.686704880522363,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_38.json",
+    "xy_distance_m": 0.12521663671775327,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_39.json",
+    "xy_distance_m": 0.5531202758808712,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_4.json",
+    "xy_distance_m": 0.5420733566083681,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_40.json",
+    "xy_distance_m": 0.6236400818006438,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_41.json",
+    "xy_distance_m": 0.20987687932419705,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_42.json",
+    "xy_distance_m": 0.5051246298729377,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_43.json",
+    "xy_distance_m": 0.11297651243389387,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_44.json",
+    "xy_distance_m": 0.19530574744257967,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_45.json",
+    "xy_distance_m": 0.5323080761015028,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_46.json",
+    "xy_distance_m": 0.5536594455736442,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_47.json",
+    "xy_distance_m": 0.5246962463111499,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_48.json",
+    "xy_distance_m": 0.6574605751120957,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_49.json",
+    "xy_distance_m": 0.2049839196098925,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_5.json",
+    "xy_distance_m": 0.4276423982535595,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_50.json",
+    "xy_distance_m": 0.19543851610026577,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_51.json",
+    "xy_distance_m": 0.12285170688410099,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_52.json",
+    "xy_distance_m": 0.22601253817670147,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_53.json",
+    "xy_distance_m": 0.20987587614805875,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_54.json",
+    "xy_distance_m": 0.16962093115812119,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_6.json",
+    "xy_distance_m": 0.66880766754202,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_7.json",
+    "xy_distance_m": 0.6249706810556593,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_8.json",
+    "xy_distance_m": 0.5790656746703632,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/1/plug_in_charger_9.json",
+    "xy_distance_m": 0.2804992228805423,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_0.json",
+    "xy_distance_m": 0.1659131435001887,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_1.json",
+    "xy_distance_m": 0.6362521824014055,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_10.json",
+    "xy_distance_m": 0.11025537650582236,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_11.json",
+    "xy_distance_m": 0.5728276820922721,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_12.json",
+    "xy_distance_m": 0.6691047501578207,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_13.json",
+    "xy_distance_m": 0.16866134789041903,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_14.json",
+    "xy_distance_m": 0.49852605330549515,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_15.json",
+    "xy_distance_m": 0.49134257912767015,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_16.json",
+    "xy_distance_m": 0.39748184625780036,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_17.json",
+    "xy_distance_m": 0.4536864861434105,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_18.json",
+    "xy_distance_m": 0.24321201943166681,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_19.json",
+    "xy_distance_m": 0.30216995923127155,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_2.json",
+    "xy_distance_m": 0.6909345797940746,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_20.json",
+    "xy_distance_m": 0.14379185793403454,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_21.json",
+    "xy_distance_m": 0.5547923104641548,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_22.json",
+    "xy_distance_m": 0.5031998285904081,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_23.json",
+    "xy_distance_m": 0.47394568745881993,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_24.json",
+    "xy_distance_m": 0.33239856550773533,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_25.json",
+    "xy_distance_m": 0.5484695222618964,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_26.json",
+    "xy_distance_m": 0.11598092250600749,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_27.json",
+    "xy_distance_m": 0.13422263445167193,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_28.json",
+    "xy_distance_m": 0.1452423294878642,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_29.json",
+    "xy_distance_m": 0.6511341389826634,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_3.json",
+    "xy_distance_m": 0.6078715176606052,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_30.json",
+    "xy_distance_m": 0.11955827714647473,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_31.json",
+    "xy_distance_m": 0.16408542738552342,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_32.json",
+    "xy_distance_m": 0.5918314275683593,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_33.json",
+    "xy_distance_m": 0.5070016699753015,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_34.json",
+    "xy_distance_m": 0.6564917029755571,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_35.json",
+    "xy_distance_m": 0.18610287713359813,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_36.json",
+    "xy_distance_m": 0.48645672155412245,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_37.json",
+    "xy_distance_m": 0.5485538722035234,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_38.json",
+    "xy_distance_m": 0.6345191636896256,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_39.json",
+    "xy_distance_m": 0.13714366949549192,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_4.json",
+    "xy_distance_m": 0.24652283786921206,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_40.json",
+    "xy_distance_m": 0.10098956540330055,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_41.json",
+    "xy_distance_m": 0.22964939370150908,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_42.json",
+    "xy_distance_m": 0.10340551019464261,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_43.json",
+    "xy_distance_m": 0.19773644831478013,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_44.json",
+    "xy_distance_m": 0.4906655971654063,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_45.json",
+    "xy_distance_m": 0.4499599737611259,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_46.json",
+    "xy_distance_m": 0.5000222082089811,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_47.json",
+    "xy_distance_m": 0.56753909461242,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_48.json",
+    "xy_distance_m": 0.14388759961312456,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_49.json",
+    "xy_distance_m": 0.404410576789222,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_5.json",
+    "xy_distance_m": 0.1255748105433787,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_50.json",
+    "xy_distance_m": 0.4641954096340262,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_51.json",
+    "xy_distance_m": 0.38588847068176724,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_52.json",
+    "xy_distance_m": 0.6089867913418642,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_53.json",
+    "xy_distance_m": 0.1684341122595373,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_54.json",
+    "xy_distance_m": 0.44167100398277803,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_6.json",
+    "xy_distance_m": 0.13538642825581332,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_7.json",
+    "xy_distance_m": 0.6951838615459284,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_8.json",
+    "xy_distance_m": 0.18194024574851309,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  },
+  {
+    "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/2/plug_in_charger_9.json",
+    "xy_distance_m": 0.41023062061221055,
+    "inside": 0.0,
+    "depth": 0.0,
+    "upright": 0.0
+  }
+]

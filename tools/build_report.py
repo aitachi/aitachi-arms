@@ -56,10 +56,10 @@ assert len(candidates) >= 3
 
 settings = {
     "date": datetime.now(timezone(timedelta(hours=8))).strftime("%Y-%m-%d %H:%M"),
-    "title": "离线训练与验证结果",
+    "title": "离线训练与配对仿真验证",
     "summary": (f'用户确认任务为插头插入白色插排。选定 {winner_label}，针对留出录像的归一化动作 MAE '
                 f'为 {lora_after:.4f}，相对未微调基座{trend(lora_first, lora_after)}。已完成真实录像上的 '
-                'RL Token 与残差行为克隆。现有资源提供开放环验证，在线 RL 和任务成功率评估需要可交互环境。'),
+                'RL Token 与残差行为克隆。新增 MuJoCo 插接阶段的在线训练和配对评估，详见闭环与外部基准章节。'),
     "gpu_result": gpu_text,
     "status": [
         ("运行环境与权重", "通过", "JAX 0.5.3 CUDA，Python 3.12 独立环境复用系统 PyTorch 2.8 CUDA。官方权重 16 个文件全数校验。"),
@@ -68,7 +68,7 @@ settings = {
         ("Rank 32 LoRA", "完成", "两组 200 步对照及一组 600 步续训，分别恢复检查点并验证。"),
         ("GPU 持续计算", gpu_class, f'续训采样均值 {gpu["mean_gpu_utilization_percent"]:.1f}%。'),
         ("离线 RL Token", "完成", "冻结模型提取真实录像特征，完成 12 个 epoch 的重建训练及残差行为克隆。"),
-        ("在线强化学习", "待环境", "已有四条离线录像。交互重置、实际奖励和闭环试次待接入。"),
+        ("在线强化学习", "已运行", "24 个 MuJoCo 训练回合，531 次 critic 更新。闭环表报告独立评估种子上的结果。"),
     ],
     "task_label": ("实际训练提示为 Insert the plug into the white power strip. 原始采集文字描述的是棕色方块入白碗。"
                    "由用户确认录像实际任务后，在 task.json 记录修订。原数据和成功字段保留，四条录像均无已审核的成功标签。"),

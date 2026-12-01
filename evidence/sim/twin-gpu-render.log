@@ -1,0 +1,5 @@
+/tmp/aitachi-robotwin/scripts/test_render.py:39: DeprecationWarning: Engine is deprecated. use sapien.Scene() directly.
+  self.engine = sapien.Engine()
+/tmp/aitachi-robotwin/scripts/test_render.py:44: DeprecationWarning: SapienRenderer is no no longer needed.
+  self.renderer = sapien.SapienRenderer()
+[32mRender Well[0m

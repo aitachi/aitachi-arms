@@ -57,6 +57,9 @@ def render(settings, target):
     }
     for field, value in substitutions.items():
         html = html.replace(f"@@{field}@@", value)
+    from closed_loop_report import sections
+    html = html.replace('<section id="data">', sections(PROJECT, table, embed_figure) + '<section id="data">')
+    html = html.replace('</nav>', '<a href="#closed-loop">闭环对照</a><a href="#external">外部基准</a></nav>')
     assert "@@" not in html
     html_path = target.with_suffix(".html")
     pdf_path = target.with_suffix(".pdf")
@@ -66,8 +69,8 @@ def render(settings, target):
         page = browser.new_page(viewport={"width": 1200, "height": 900})
         page.goto(html_path.as_uri())
         page.evaluate("document.fonts.ready")
-        assert page.locator("section").count() == 8
-        assert page.locator("img").count() == 3
+        assert page.locator("section").count() == 11
+        assert page.locator("img").count() == 5
         assert page.eval_on_selector_all("img", "images => images.every(image => image.complete && image.naturalWidth > 0)")
         page.pdf(path=str(pdf_path), print_background=True, prefer_css_page_size=True,
                  display_header_footer=True, header_template="<div></div>",

@@ -3,15 +3,21 @@ import argparse
 import dataclasses
 import json
 import sys
+import os
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from insertion import Fixture,HERE
 import numpy as np
+OUTPUT=HERE
+if os.environ.get("TWIN_URDF"):
+    from twin_fixture import TwinClient as Fixture
+    OUTPUT=HERE/"twin-transfer"
+    OUTPUT.mkdir(exist_ok=True)
 
 def controls():
     env=Fixture()
     rows=[]
-    for seed in range(1000,1024):
+    for seed in range(1000,1032):
         for name in ("oracle","hold","open"):
             env.reset(seed)
             initial=env.initial
@@ -22,8 +28,11 @@ def controls():
                 _,success,drop=env.step(a)
                 if success or drop: break
             rows.append(dict(policy=name,seed=seed,initial=initial,success=success,steps=i+1))
-    (HERE/"controls.json").write_text(json.dumps(rows))
-    assert all(r["success"]==(r["policy"]=="oracle") for r in rows)
+    (OUTPUT/"controls.json").write_text(json.dumps(rows))
+    assert not any(r["success"] for r in rows if r["policy"]!="oracle")
+    positives=sum(r["success"] for r in rows if r["policy"]=="oracle")
+    if OUTPUT==HERE: assert positives==32
+    else: assert positives>0, "cross-engine fixture has no demonstrated reachable seeds"
 
 
 def run(mode):
@@ -85,9 +94,13 @@ def run(mode):
         return x,ref,reference
     env=Fixture()
     replay=[]
-    path=HERE/(mode+".jsonl")
-    with path.open("w") as out:
-        for seed in (range(24) if mode=="train" else range(1000,1024)):
+    path=OUTPUT/(mode+".jsonl")
+    completed=set()
+    if mode!="train" and path.exists():
+        completed={json.loads(line)["seed"] for line in path.read_text().splitlines()}
+    with path.open("w" if mode=="train" else "a") as out:
+        for seed in (range(24) if mode=="train" else range(1000,1032)):
+            if seed in completed: continue
             env.reset(seed)
             initial=env.initial
             total=0.

@@ -1,0 +1,41 @@
+[
+  {
+    "case": "no contact",
+    "contacts": 0,
+    "observed": false,
+    "expected": false,
+    "passed": true
+  },
+  {
+    "case": "central contact",
+    "contacts": 1,
+    "observed": true,
+    "expected": true,
+    "passed": true
+  },
+  {
+    "case": "off-axis contact",
+    "contacts": 1,
+    "observed": false,
+    "expected": false,
+    "passed": true
+  },
+  {
+    "case": "aligned",
+    "observed": true,
+    "expected": true,
+    "passed": true
+  },
+  {
+    "case": "boundary",
+    "observed": false,
+    "expected": false,
+    "passed": true
+  },
+  {
+    "case": "closed",
+    "observed": false,
+    "expected": false,
+    "passed": true
+  }
+]
