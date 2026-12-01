@@ -33,6 +33,12 @@ PiPER 双相机插接实验。四条原始录制包含主视角、腕部视角�
 | RoboDojo `plug_in_charger` | 官方任务的深度、包含、朝向和双臂回位判据；165 个官方复位布局 | 5/5 已知状态符合预期，165/165 初态均未达到插入几何条件。公开配置为双 ARX X5。 |
 | RoboTwin 2.0 | 官方 SAPIEN 渲染冒烟、PiPER URDF 关节跟踪、`press_stapler` 接触判定和 `place_object_stand` 放置判定 | 两次相同复位后八关节终态一致，6/6 接触及放置案例符合预期。 |
 
+![Isaac Sim 实际渲染的充电头与白色插排初态](figures/07-robodojo-isaac.png)
+
+Isaac Sim 5.1 官方兼容性检查通过。RoboDojo 安装检查 14 项通过、3 项独立策略服务检查跳过、0 项失败。原生场景完成 50 次显式物理步进并输出 320×240 RGB。[安装检查](evidence/sim/dojo-install-check.json) · [物理步进与相机记录](evidence/sim/dojo-scene.json)
+
+官方任务类使用布局 0、1、2，各复位后执行 50 次空动作物理步进，奖励与评分均为零。充电头平面位置与朝向都未满足条件，双臂回位成立。CuRobo 规划器使用 CUDA，官方 NumPy 奖励解析器使用 CPU 位姿接口。[三次原生运行结果](evidence/sim/dojo-native.json)
+
 外部基准尚无本策略的官方整任务得分。[基准运行状态](evidence/sim/external-status.json) · [官方判据测试](server/piper-pi05/sim/benchmark_checks.py)
 
 仓库已收录 10 个训练后的 Rank 32 适配器张量、归一化统计、192 维 RL Token、离线残差头和在线 TD3 演员。可按 SHA-256 逐文件核验。完整 Orbax 检查点保存在下方服务器路径。[模型文件与摘要](models/)
@@ -49,7 +55,7 @@ PiPER 双相机插接实验。四条原始录制包含主视角、腕部视角�
 | RL Token 与残差 | 96 个训练窗和 32 个验证窗。冻结参考策略与残差行为克隆的归一化 MAE 为 0.2784 和 0.2602。关节 MAE 下降，夹爪 MAE 略升。 |
 | 在线强化学习 | 已在自建 MuJoCo 近孔插接场景完成，见上方配对结果。 |
 
-首轮按原始录制分组，最后一条原始录像留出验证。上述误差为开放环动作预测与记录命令之间的差异。模型选择使用这一条留出录像，闭环成功率和跨采集批次泛化仍待验证。
+首轮按原始录制分组，最后一条原始录像留出验证。上述误差为开放环动作预测与记录命令之间的差异。模型选择使用这一条留出录像，两套仿真的闭环结果列于上表。跨采集批次泛化和实机成功率仍待验证。
 
 ## 报告与图像
 
@@ -140,3 +146,17 @@ for mode in controls train base lora bc rl; do
   ../../openpi05/.venv312/bin/python experiment.py "$mode" || exit 1
 done
 ```
+
+
+### 下一轮训练的对照方案
+
+1. 以原始录像为分组单元做四折留一交叉验证。每折仅对训练来源生成同步双视角增广，原始验证片保持不变。原片、时间索引、动作窗口与增广随机种子共享可追溯标识。分别标注持握、对孔、推进、释放，遇到遮挡保留未知标签。
+2. 固定 rank 32、更新步数、有效批量和采样窗口，对照原片训练、仅光度增广、光度增广加阶段均衡采样。每组以三个独立训练种子重复。分别报告各阶段关节误差、持握阶段错误张开率和模型间的配对差异。
+3. 冻结同一 LoRA 检查点，比较离线残差、在线 TD3、无 token 残差和带成功示范回放的 TD3。各组使用相同环境交互预算，分开记录示范与在线产生的成功数。课程依次扩大横向、角度和轴向误差，只使用训练种子调参。
+4. 最终评估每个引擎至少 100 个新初态，各策略复用初态且关闭探索噪声，锁定奖励和成功阈值。按回合记录深度、侧向误差、松手、超时和三步稳定成功率，给出 Wilson 区间和配对差值区间。真机验收单列物理插深、释放后保持与力限，须有独立实测数据。
+
+### 服务器镜像测速
+
+对同一 Ubuntu 软件索引请求前 8 MiB，各进行三次单连接 HTTPS 下载，六次均返回 HTTP 206。清华 TUNA 吞吐中位数 6.65 MiB/s，华为云 13.80 MiB/s，含建连时间。该结果描述服务器到镜像的下载路径。[原始采样](evidence/sim/mirror-speed.csv)
+
+在 RoboDojo 环境中已安装 Isaac Sim 5.1、IsaacLab 和 CuRobo。任务资产初始化后，先在官方仓库执行 `python utils/update_embodiment_config_path.py`，再用该环境的 Python 调用 `dojo_native.py <官方仓库路径> <输出JSON路径>`。无窗口服务器使用 NVIDIA Vulkan ICD，系统库含 libglu1-mesa、libxt6。步骤和版本见 [安装脚本](server/piper-pi05/sim/finish_dojo.sh) 和 [来源清单](references.md)。

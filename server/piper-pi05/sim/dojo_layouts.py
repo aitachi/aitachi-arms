@@ -1,5 +1,5 @@
 """Test released reset definitions using RoboDojo's geometric predicates."""
-import itertools,json,sys
+import json,sys
 from pathlib import Path
 from types import SimpleNamespace
 import numpy as np
@@ -10,8 +10,10 @@ rows=[]
 for file in sorted((root/"Assets/Eval_Layout").rglob("plug_in_charger_*.json")):
     data=json.loads(file.read_text())["Rigid"]
     def box(inst_name,**kw):
-        extent=np.array(data[inst_name][0]["physics"]["size"])/2
-        return list(itertools.product(*[[-v,v] for v in extent]))
+        record=data[inst_name][0]
+        asset=root/"Assets/Object/RoboDojo/Rigid"/record["category"]/f'{record["category_idx"]:05d}'/"metadata.json"
+        vertices=json.loads(asset.read_text())["geometry"]["oriented_bbox"]["vertices"]
+        return np.asarray(vertices)*np.asarray(record["scale"])
     def pose(inst_name,**kw):
         obj=data[inst_name][0]
         return obj["default_pos"],obj["default_ori"]

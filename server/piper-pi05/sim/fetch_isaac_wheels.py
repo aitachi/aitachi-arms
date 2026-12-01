@@ -12,9 +12,9 @@ class Links(HTMLParser):
     def handle_starttag(self,tag,attrs):
         if tag=="a":
             self.links.append(dict(attrs).get("href",""))
-def fetch(name,folder):
+def fetch(name,folder,resume=False):
     torch_version={"torch":"2.7.0","torchvision":"0.22.0","torchaudio":"2.7.0"}
-    base=("https://download.pytorch.org/whl/cu128/" if name in torch_version else "https://pypi.nvidia.com/")+name+"/"
+    base=("https://download.pytorch.org/whl/cu128/" if name in torch_version else "https://pypi.nvidia.cn/")+name+"/"
     links=Links();links.links=[]
     r=requests.get(base,timeout=40);r.raise_for_status();links.feed(r.text)
     version=torch_version[name]+"+cu128-" if name in torch_version else "5.1.0.0-"
@@ -27,21 +27,31 @@ def fetch(name,folder):
     with requests.get(url,headers={"Range":"bytes=0-0"},stream=True,timeout=35) as resp:
         resp.raise_for_status()
         size=int(resp.headers["Content-Range"].split("/")[-1])
-    with temp.open("wb") as f: f.truncate(size)
+    if resume:
+        if not temp.exists(): return
+        assert temp.stat().st_size==size
+    else:
+        with temp.open("wb") as f: f.truncate(size)
     def block(start):
         end=min(size,start+8*1024**2)-1
+        if resume:
+            with temp.open("rb") as f:
+                if os.lseek(f.fileno(),start,os.SEEK_HOLE)>end: return
         for attempt in range(4):
             try:
-                response=requests.get(url+"?part="+str(start),headers={"Range":f"bytes={start}-{end}"},timeout=80)
-                assert response.status_code==206 and len(response.content)==end-start+1
+                response=requests.get(url,headers={"Range":f"bytes={start}-{end}"},timeout=45)
+                assert response.status_code==206 and response.headers.get("Content-Range")==f"bytes {start}-{end}/{size}" and len(response.content)==end-start+1
                 with temp.open("r+b") as f:
                     f.seek(start); f.write(response.content)
                 return
             except (requests.RequestException,AssertionError):
                 if attempt==3: raise
-    with cf.ThreadPoolExecutor(8) as pool: list(pool.map(block,range(0,size,8*1024**2)))
+    blocks=range(0,size,8*1024**2)
+    with cf.ThreadPoolExecutor(18 if resume else 8) as pool: list(pool.map(block,reversed(blocks) if resume else blocks))
+    if final.exists(): return
     with temp.open("rb") as f: assert hashlib.file_digest(f,"sha256").hexdigest()==expected
-    temp.rename(final)
+    if resume: os.link(temp,final)
+    else: temp.rename(final)
     print(final.name,final.stat().st_size,flush=True)
 
 if __name__=="__main__":

@@ -1,0 +1,8 @@
+[INFO][AppLauncher]: Using device: cuda:0
+[115.429s] Simulation App Startup Complete
+	Environment device    : cpu
+	Physics step-size     : 0.004
+	Rendering step-size   : 0.04
+[INFO] Resetting all environments
+[INFO] Resetting all environments
+[INFO] Resetting all environments

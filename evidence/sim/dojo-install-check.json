@@ -1,0 +1,94 @@
+{
+  "counts": {
+    "pass": 14,
+    "warn": 3,
+    "fail": 0
+  },
+  "checks": [
+    {
+      "status": "PASS",
+      "name": "env package",
+      "message": "/root/autodl-tmp/aitachi-arms/benchmarks/robodojo/env"
+    },
+    {
+      "status": "PASS",
+      "name": "robodojo launcher",
+      "message": "/root/autodl-tmp/aitachi-arms/benchmarks/robodojo/scripts/robodojo.sh"
+    },
+    {
+      "status": "PASS",
+      "name": "task inventory helper",
+      "message": "/root/autodl-tmp/aitachi-arms/benchmarks/robodojo/scripts/internal/task_inventory.py"
+    },
+    {
+      "status": "PASS",
+      "name": "env_cfg",
+      "message": "/root/autodl-tmp/aitachi-arms/benchmarks/robodojo/env_cfg/arx_x5.yml"
+    },
+    {
+      "status": "PASS",
+      "name": "task config",
+      "message": "/root/autodl-tmp/aitachi-arms/benchmarks/robodojo/task/RoboDojo/config/plug_in_charger.yml"
+    },
+    {
+      "status": "PASS",
+      "name": "robot assets",
+      "message": "/root/autodl-tmp/aitachi-arms/benchmarks/robodojo/Assets/Robots"
+    },
+    {
+      "status": "PASS",
+      "name": "object assets",
+      "message": "/root/autodl-tmp/aitachi-arms/benchmarks/robodojo/Assets/Object/RoboDojo"
+    },
+    {
+      "status": "PASS",
+      "name": "eval layouts",
+      "message": "/root/autodl-tmp/aitachi-arms/benchmarks/robodojo/Assets/Eval_Layout/RoboDojo"
+    },
+    {
+      "status": "PASS",
+      "name": "materials",
+      "message": "/root/autodl-tmp/aitachi-arms/benchmarks/robodojo/Assets/Material"
+    },
+    {
+      "status": "WARN",
+      "name": "policy checks",
+      "message": "skipped; pass --policy-dir to validate a policy"
+    },
+    {
+      "status": "PASS",
+      "name": "task inventory",
+      "message": "{'config_only': 0, 'missing_class': 0, 'missing_config': 0, 'runnable': 54, 'tasks': 54}"
+    },
+    {
+      "status": "PASS",
+      "name": "env_cfg references",
+      "message": "all referenced sim/scene/robot/camera files exist"
+    },
+    {
+      "status": "WARN",
+      "name": "policy processor",
+      "message": "skipped; pass --policy-dir to validate"
+    },
+    {
+      "status": "PASS",
+      "name": "python import",
+      "message": "env.global_configs imports"
+    },
+    {
+      "status": "PASS",
+      "name": "sim conda env",
+      "message": "RoboDojo"
+    },
+    {
+      "status": "WARN",
+      "name": "policy conda env",
+      "message": "skipped; pass --policy-env to validate"
+    },
+    {
+      "status": "PASS",
+      "name": "Isaac imports",
+      "message": "isaacsim and isaaclab import in RoboDojo"
+    }
+  ]
+}

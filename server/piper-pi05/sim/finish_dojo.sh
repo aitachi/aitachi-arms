@@ -11,11 +11,13 @@ export PIP_INDEX_URL=https://repo.huaweicloud.com/repository/pypi/simple
 export PIP_FIND_LINKS="$WHEELHOUSE"
 export TMPDIR=/dev/shm
 export TERM=xterm-256color
-export SETUPTOOLS_SCM_PRETEND_VERSION=2.0.0
+export SETUPTOOLS_SCM_PRETEND_VERSION_FOR_NVIDIA_CUROBO=2.0.0
 export CMAKE_BUILD_PARALLEL_LEVEL=4 MAX_JOBS=4
 cd "$DOJO_ROOT"
-python -m pip install torch==2.7.0+cu128 torchvision==0.22.0+cu128 torchaudio==2.7.0+cu128
-python -m pip install 'isaacsim[all,extscache]==5.1.0' --extra-index-url https://pypi.nvidia.com
+python -m pip install --no-index --find-links "$WHEELHOUSE" torch==2.7.0+cu128 torchvision==0.22.0+cu128 torchaudio==2.7.0+cu128
+while [ "$(find "$WHEELHOUSE" -name 'isaacsim_*-5.1*.whl' | wc -l)" -lt 24 ]; do sleep 15; done
+python -m pip install "$WHEELHOUSE"/isaacsim-5.1*.whl "$WHEELHOUSE"/isaacsim_*-5.1*.whl
 python -c 'import isaacsim; print(isaacsim.__path__)'
 bash scripts/install.sh --from isaaclab
 
+python utils/update_embodiment_config_path.py

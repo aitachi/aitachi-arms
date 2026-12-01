@@ -59,7 +59,7 @@ settings = {
     "title": "离线训练与配对仿真验证",
     "summary": (f'用户确认任务为插头插入白色插排。选定 {winner_label}，针对留出录像的归一化动作 MAE '
                 f'为 {lora_after:.4f}，相对未微调基座{trend(lora_first, lora_after)}。已完成真实录像上的 '
-                'RL Token 与残差行为克隆。新增 MuJoCo 插接阶段的在线训练和配对评估，详见闭环与外部基准章节。'),
+                'RL Token 与残差行为克隆。在线 TD3 已完成 531 次 critic 更新。在 MuJoCo 和 SAPIEN 的各 32 组配对初态上，基座、LoRA 和 RL Token 的插入成功数均为 0。'),
     "gpu_result": gpu_text,
     "status": [
         ("运行环境与权重", "通过", "JAX 0.5.3 CUDA，Python 3.12 独立环境复用系统 PyTorch 2.8 CUDA。官方权重 16 个文件全数校验。"),

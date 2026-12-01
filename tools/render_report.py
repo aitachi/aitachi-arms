@@ -53,7 +53,7 @@ def render(settings, target):
                              settings["rlt_metrics"]) if settings.get("rlt_metrics") else "",
         "FIGURE_1": embed_figure("01-training-and-gpu-2d.png", "图 1　Rank 32 训练损失及微批 4 的 GPU 采样。"),
         "FIGURE_2": embed_figure("02-offline-comparison-2d.png", "图 2　LoRA 留出对照、残差行为克隆及 RL Token 置零消融。"),
-        "FIGURE_3": embed_figure("03-end-effector-trajectory-3d.png", "图 3　实测末端三维轨迹与两个正交投影。"),
+        "FIGURE_3": embed_figure("03-end-effector-trajectory-3d.png", "图 3　实测末端三维轨迹与两个正交投影。多视图展示参考本地 NeurIPS 2025 论文 BridgeVLA 图 1–2。"),
     }
     for field, value in substitutions.items():
         html = html.replace(f"@@{field}@@", value)
@@ -70,7 +70,7 @@ def render(settings, target):
         page.goto(html_path.as_uri())
         page.evaluate("document.fonts.ready")
         assert page.locator("section").count() == 12
-        assert page.locator("img").count() == 6
+        assert page.locator("img").count() == 7
         assert page.eval_on_selector_all("img", "images => images.every(image => image.complete && image.naturalWidth > 0)")
         page.pdf(path=str(pdf_path), print_background=True, prefer_css_page_size=True,
                  display_header_footer=True, header_template="<div></div>",

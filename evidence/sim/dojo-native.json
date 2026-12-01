@@ -1,0 +1,50 @@
+[
+  {
+    "layout": "plug_in_charger_0.json",
+    "physics_steps": 50,
+    "predicates": [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "reward": [
+      0.0
+    ],
+    "score": [
+      0.0
+    ]
+  },
+  {
+    "layout": "plug_in_charger_1.json",
+    "physics_steps": 50,
+    "predicates": [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "reward": [
+      0.0
+    ],
+    "score": [
+      0.0
+    ]
+  },
+  {
+    "layout": "plug_in_charger_2.json",
+    "physics_steps": 50,
+    "predicates": [
+      1.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "reward": [
+      0.0
+    ],
+    "score": [
+      0.0
+    ]
+  }
+]
