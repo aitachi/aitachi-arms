@@ -6,14 +6,14 @@ PiPER 双相机插接实验。四条原始录制包含主视角、腕部视角�
 
 | 内容 | 入口 |
 | --- | --- |
-| 环境准备、国内镜像下载与推理冒烟 | [安装与下载脚本](server/openpi05-setup/) · [冒烟日志](evidence/smoke.log) |
+| GPU 推理冒烟 | [推理服务与冒烟测试](server/openpi05-setup/) · [冒烟日志](evidence/smoke.log) |
 | 四条示教的数据处理、增广和 Rank 32 LoRA | [数据处理](server/piper-pi05/build_data.py) · [训练入口](server/piper-pi05/piper_openpi.py) |
 | RL Token、TD3、MuJoCo 与 SAPIEN | [训练与仿真源码](server/piper-pi05/sim/) · [第二轮复现步骤](evidence/round2/README.md) |
 | 权重、逐回合证据、作图和报告 | [模型](models/) · [证据](evidence/) · [报告生成代码](tools/) · [HTML 与 PDF](reports/) |
 
 训练报告 HTML 内嵌 10 张 PNG，以便下载后离线查看。GitHub Languages 按纳入统计的文件字节数计算，这些图片的 Base64 文本也计入 HTML。
 
-仓库公开了本项目脚本、模型适配器、策略头和评估记录。四条原始双相机录像、生成的完整图像数据库和完整 Orbax 检查点保存在训练服务器；公开仓库可以重绘结果，单独克隆后从原始录像重训还需取得这些录像及上游基座权重。OpenPI、LeRobot、RoboTwin 与 RoboDojo 的上游版本见 [源码版本](server/openpi05-setup/source-versions.txt) 和 [来源清单](references.md)。安装目录还保存了初期 Python 3.11 安装尝试的脚本；已验收运行环境使用 Python 3.12。训练恢复脚本含当次作业路径或进程号，复现以第二轮入口为准。
+仓库公开了本项目脚本、模型适配器、策略头和评估记录。四条原始双相机录像、生成的完整图像数据库和完整 Orbax 检查点保存在训练服务器；公开仓库可以重绘结果，单独克隆后从原始录像重训还需取得这些录像及上游基座权重。OpenPI、LeRobot、RoboTwin 与 RoboDojo 的上游版本见 [源码版本](server/openpi05-setup/source-versions.txt) 和 [来源清单](references.md)。环境准备与镜像下载脚本保存在训练服务器。已验收运行环境使用 Python 3.12。训练恢复脚本含当次作业路径或进程号，复现以第二轮入口为准。
 
 <!-- round2-start -->
 ## 第二轮 · 100 组配对插接
@@ -256,4 +256,4 @@ done
 
 对同一 Ubuntu 软件索引请求前 8 MiB，各进行三次单连接 HTTPS 下载，六次均返回 HTTP 206。清华 TUNA 吞吐中位数 6.65 MiB/s，华为云 13.80 MiB/s，含建连时间。该结果描述服务器到镜像的下载路径。[原始采样](evidence/sim/mirror-speed.csv)
 
-在 RoboDojo 环境中已安装 Isaac Sim 5.1、IsaacLab 和 CuRobo。任务资产初始化后，先在官方仓库执行 `python utils/update_embodiment_config_path.py`，再用该环境的 Python 调用 `dojo_native.py <官方仓库路径> <输出JSON路径>`。无窗口服务器使用 NVIDIA Vulkan ICD，系统库含 libglu1-mesa、libxt6。步骤和版本见 [安装脚本](server/piper-pi05/sim/finish_dojo.sh) 和 [来源清单](references.md)。
+在 RoboDojo 环境中已安装 Isaac Sim 5.1、IsaacLab 和 CuRobo。任务资产初始化后，先在官方仓库执行 `python utils/update_embodiment_config_path.py`，再用该环境的 Python 调用 `dojo_native.py <官方仓库路径> <输出JSON路径>`。无窗口服务器使用 NVIDIA Vulkan ICD，系统库含 libglu1-mesa、libxt6。版本见 [来源清单](references.md)。

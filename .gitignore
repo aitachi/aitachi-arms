@@ -1,3 +1,19 @@
 __pycache__/
 *.py[cod]
 
+
+# Server-only provisioning and mirror downloads
+/server/openpi05-setup/download_checkpoint.py
+/server/openpi05-setup/download_modelscope.py
+/server/openpi05-setup/download_modelscope_cdn.py
+/server/openpi05-setup/download_parallel.py
+/server/openpi05-setup/install.sh
+/server/openpi05-setup/local_fallback.py
+/server/openpi05-setup/prepare.sh
+/server/openpi05-setup/python311.sh
+/server/openpi05-setup/run_when_ready.sh
+/server/openpi05-setup/upstream-pyproject.toml
+/server/openpi05-setup/upstream-uv.lock
+/server/piper-pi05/sim/dojo_assets.py
+/server/piper-pi05/sim/fetch_isaac_wheels.py
+/server/piper-pi05/sim/finish_dojo.sh
