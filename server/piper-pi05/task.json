@@ -1,0 +1,7 @@
+{
+  "prompt": "Insert the plug into the white power strip.",
+  "recorded_prompt": "Find the brown block and place it in the white bowl.",
+  "confirmation": "User confirmed the task shown in the four recordings.",
+  "interaction_environment": null,
+  "success_annotations": null
+}

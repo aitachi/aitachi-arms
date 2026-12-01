@@ -1,0 +1,117 @@
+{
+  "commit": "ac41fcbcdda598f01b51cf6175ed9a24d0dacadc",
+  "joints": [
+    {
+      "name": "joint1",
+      "origin": {
+        "xyz": "0 0 0.123",
+        "rpy": "0 0 0"
+      },
+      "axis": "0 0 1",
+      "limit": {
+        "lower": "-2.618",
+        "upper": "2.618",
+        "effort": "100",
+        "velocity": "5"
+      }
+    },
+    {
+      "name": "joint2",
+      "origin": {
+        "xyz": "0 0 0",
+        "rpy": "1.5708 -0.1359 -3.1416"
+      },
+      "axis": "0 0 1",
+      "limit": {
+        "lower": "0",
+        "upper": "3.14",
+        "effort": "100",
+        "velocity": "5"
+      }
+    },
+    {
+      "name": "joint3",
+      "origin": {
+        "xyz": "0.28503 0 0",
+        "rpy": "0 0 -1.7939"
+      },
+      "axis": "0 0 1",
+      "limit": {
+        "lower": "-2.967",
+        "upper": "0",
+        "effort": "100",
+        "velocity": "5"
+      }
+    },
+    {
+      "name": "joint4",
+      "origin": {
+        "xyz": "-0.021984 -0.25075 0",
+        "rpy": "1.5708 0 0"
+      },
+      "axis": "0 0 1",
+      "limit": {
+        "lower": "-1.745",
+        "upper": "1.745",
+        "effort": "100",
+        "velocity": "5"
+      }
+    },
+    {
+      "name": "joint5",
+      "origin": {
+        "xyz": "0 0 0",
+        "rpy": "-1.5708 0 0"
+      },
+      "axis": "0 0 1",
+      "limit": {
+        "lower": "-1.22",
+        "upper": "1.22",
+        "effort": "100",
+        "velocity": "5"
+      }
+    },
+    {
+      "name": "joint6",
+      "origin": {
+        "xyz": "8.8259E-05 -0.091 0",
+        "rpy": "1.5708 0 0"
+      },
+      "axis": "0 0 1",
+      "limit": {
+        "lower": "-2.0944",
+        "upper": "2.0944",
+        "effort": "100",
+        "velocity": "3"
+      }
+    },
+    {
+      "name": "joint7",
+      "origin": {
+        "xyz": "0 0 0.1358",
+        "rpy": "1.5708 0 0"
+      },
+      "axis": "0 0 1",
+      "limit": {
+        "lower": "0",
+        "upper": "0.035",
+        "effort": "10",
+        "velocity": "1"
+      }
+    },
+    {
+      "name": "joint8",
+      "origin": {
+        "xyz": "0 0 0.1358",
+        "rpy": "1.5708 0 -3.1416"
+      },
+      "axis": "0 0 -1",
+      "limit": {
+        "lower": "-0.035",
+        "upper": "0",
+        "effort": "10",
+        "velocity": "1"
+      }
+    }
+  ]
+}

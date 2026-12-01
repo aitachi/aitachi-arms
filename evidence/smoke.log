@@ -1,0 +1,5 @@
+Checkpoint verified: 16 files
+Health check: HTTP 200
+Inference 1: actions=(10, 7) dtype=float64 finite=True roundtrip=51.975s server_infer=51973.1ms
+Inference 2: actions=(10, 7) dtype=float64 finite=True roundtrip=0.091s server_infer=89.4ms
+SMOKE PASS

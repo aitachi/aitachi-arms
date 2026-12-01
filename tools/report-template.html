@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>aitachi-arms · PiPER 训练对比报告</title>
+<style>
+:root{--ink:#162335;--muted:#4a5c71;--accent:#046d66;--line:#d6e0e5;--paper:#f3f7f8;--wash:#e8f4f1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 "Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+main{max-width:1100px;margin:auto;background:white;padding:38px 56px 64px}.mast{border-top:6px solid var(--accent);padding:34px 0 14px}.eyebrow{font-size:13px;letter-spacing:.08em;color:var(--accent);font-weight:bold}
+h1{font-size:44px;line-height:1.2;letter-spacing:-.035em;margin:.28em 0}h2{font-size:27px;line-height:1.35;margin:0 0 10px}h3{font-size:17px;margin:18px 0 4px}p{margin:0 0 10px}.lede{font-size:17px;color:var(--muted)}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:14px 0 32px;padding:12px 0;border-block:1px solid var(--line)}a{color:#056b68;text-underline-offset:3px}section{margin-top:36px}section:not(:first-of-type){border-top:2px solid var(--line);padding-top:20px}table{border-collapse:collapse;width:100%;font-size:13px;margin:12px 0 17px}th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{background:var(--wash);font-weight:700}tr,aside,pre,.metrics{break-inside:avoid}thead{display:table-header-group}
+aside{background:var(--wash);border-left:3px solid var(--accent);padding:9px 13px;margin:12px 0 15px}aside p:last-child{margin:0}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0}.metrics div{padding:9px;border-top:2px solid var(--accent);background:var(--paper)}.metrics strong{display:block;font-size:23px;color:var(--accent)}.metrics small{color:var(--muted)}
+ol,ul{padding-left:1.4em;margin:5px 0 12px}li{margin-bottom:4px}.muted{color:var(--muted)}.mono,code,pre{font-family:Consolas,"Courier New",monospace}code{overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f0f4f7;padding:9px 12px;margin:8px 0;font-size:11px;line-height:1.5}
+.footnote{font-size:12px;color:var(--muted)}.flag{color:#84471a;font-weight:700}.verified{color:var(--accent);font-weight:700}
+figure{margin:11px 0;break-inside:avoid}figure img{display:block;width:100%;max-height:210px;object-fit:contain}figcaption{color:var(--muted);font-size:12px;margin-top:4px}
+.figure-plate img{max-height:none;object-fit:initial}.figure-plate{margin:17px 0}
+@media(max-width:760px){main{padding:24px 16px 40px}h1{font-size:32px}.metrics{grid-template-columns:repeat(2,1fr)}table{font-size:12px}}
+@media print{@page{size:A4;margin:15mm 15mm 16mm}body{background:white;font-size:10.3pt;line-height:1.54}main{padding:0;max-width:none}nav{display:none}.mast{padding:14px 0 5px}h1{font-size:31pt}h2{font-size:20pt}.lede{font-size:11pt}h3{font-size:12pt}section{margin-top:19px}section:not(:first-of-type){break-before:page;border:0;padding-top:0}th,td{padding:5px 6px}thead,tr{break-inside:avoid}table{font-size:9.1pt}.metrics strong{font-size:17pt}pre{font-size:8pt}h1,h2,h3{break-after:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body><main>
+<header class="mast"><div class="eyebrow">OPENPI / PIPER · 实验记录</div><h1>aitachi-arms</h1><p class="lede">PiPER 插接任务对比报告 · π₀.₅、Rank 32 LoRA 与 RL Token</p><p class="muted">@@DATE@@（Asia/Shanghai） · @@REPORT_STATE@@</p></header>
+<nav aria-label="报告目录"><a href="#status">结果与流程</a><a href="#data">数据与对齐</a><a href="#augmentation">增广与分组</a><a href="#lora">LoRA 实验</a><a href="#rlt">RL Token</a><a href="#figures-2d">二维对照</a><a href="#figures-3d">三维轨迹</a><a href="#reproduction">复现与验收</a></nav>
+<section id="status">
+<h2>结果与任务流程</h2>
+<div class="metrics"><div><strong>4</strong><small>独立原始录制</small></div><div><strong>1,985</strong><small>有效对齐帧</small></div><div><strong>40</strong><small>落盘视觉轨迹版本</small></div><div><strong>1,811</strong><small>原始十步动作窗</small></div></div>
+<aside><p>@@SUMMARY@@</p></aside>
+<table><thead><tr><th>阶段</th><th>状态</th><th>证据或放行条件</th></tr></thead><tbody>@@STATUS_ROWS@@</tbody></table>
+<h3>GPU 算力实测</h3><p>@@GPU_RESULT@@</p>
+<p class="footnote">硬件为 NVIDIA RTX 4090 D（24 GB）和 Ubuntu 22.04。OpenPI 固定提交为 <code>215abfb217dbac7d5f1273282331b9b1866c0479</code>。权重选择为官方 π₀.₅-LIBERO，PiPER 适配结果需单独评估。<br><a href="https://github.com/Physical-Intelligence/openpi/tree/215abfb217dbac7d5f1273282331b9b1866c0479">OpenPI 源码与发布说明</a></p>
+</section>
+<section id="data">
+<h2>源数据、任务语义与时间对齐</h2>
+<p>记录原生状态为 J1-J6（弧度）及夹爪开度（米）。动作取已抓取的控制目标，表示七维绝对关节与夹爪命令。读数与动作利用帧表回溯到原始 <code>samples.jsonl</code>，并与 LeRobot v3 Parquet 逐行比较。保留原始逻辑索引、两路图像路径和单调时钟纳秒值。</p>
+<aside><p>@@TASK_LABEL@@</p></aside>
+<table><thead><tr><th>录制 ID</th><th>原始／有效</th><th>连续段</th><th>十步窗</th><th>相机时差 P95／最大（ms）</th></tr></thead><tbody>@@DATA_ROWS@@</tbody></table>
+<p>采样标称 20 Hz。原导出以每个有效段的独立时间锚点做最近邻匹配，阈值 20 ms。独立复核中，连续段内样本间隔 P95 在 50.60-51.01 ms。相机时差按主机接收时间计算，最大约 41.14 ms。接收时间可回溯，曝光级同步精度待实测。</p>
+<p>动作窗口仅从同一连续段中取完整 10 步。段间缺口、控制目标缺失、角度模式和过期帧沿用原始标记。微小负夹爪命令保留在监督记录中，实体控制的下限由实际驱动约束和现场标定确定。</p>
+<p>原始 JPG 由帧表明确指向，直接用作重新导出。联机训练以 RGB 主视角、RGB 腕部视角、关节反馈和对应动作构成观测。Pi05 的第三视角槽位用零值和无效掩码，避免让模型将填充值解释为真实传感器。</p>
+</section>
+<section id="augmentation">
+<h2>40 个视觉版本与分组验证</h2>
+<p>每条录制保留一个基线版本并派生九个视觉版本。主摄和腕部采用时间一致的变换。对原始 640 × 480 图像等比例缩小为 224 × 168，再补边到 224 × 224。七维状态、动作、源帧索引、时间戳和有效段原样共享。</p>
+<table><thead><tr><th>变换</th><th>设置</th><th>用途</th></tr></thead><tbody>
+<tr><td>基线</td><td>等比缩放和补边</td><td>作为训练对照及留出评估输入</td></tr>
+<tr><td>曝光下调／上调</td><td>像素增减 8</td><td>测量对光照漂移的敏感度</td></tr>
+<tr><td>对比度降低／提高</td><td>围绕 127.5 乘 0.90／1.10</td><td>覆盖轻度成像对比变化</td></tr>
+<tr><td>偏暖／偏冷</td><td>红蓝通道独立缩放 0.98-1.035</td><td>模拟相机白平衡漂移</td></tr>
+<tr><td>轻模糊</td><td>3 × 3 高斯核，σ 0.65</td><td>覆盖轻微失焦</td></tr>
+<tr><td>取景向左／右偏</td><td>横向 ±2、纵向 ∓1 像素</td><td>控制幅度的图像裁切偏移</td></tr>
+</tbody></table>
+<p>SQLite 写入主视角和腕部 JPEG，主键为视觉版本和帧号。每条源轨迹使用相同标签文件。导出检查覆盖各版本帧数、数据库完整性和训练数据形状。色相、左右取向、时序与动作单位保留原义。</p>
+<p>两组微调均使用 OpenPI 默认的模型内随机增广和相同训练预算。两组差异是是否额外读取落盘的九种视觉版本。</p>
+<h3>训练与验证分配</h3>
+<p>首轮将最后录制的 <code>20261130-112245-340</code> 整条留出。三个训练源分别贡献 408、434、431 个原始窗口。无增广组有 1,273 窗，有增广组有 12,730 窗。验证组使用留出源的 538 个原始窗口，其他验证源视觉版本仅用于独立扰动检查。四折留一按同样规则单独计算归一化和指标。</p>
+<p class="footnote">相邻动作窗高度重叠。用于衡量验证不确定性的单位是独立录制或独立闭环试次。本数据集有 4 条独立录制，分析按录制分组以保留视觉版本之间的相关性。</p>
+</section>
+<section id="lora">
+<h2>Rank 32 LoRA 微调和对照设计</h2>
+<p>使用 π₀.₅ 预训练体系的 LIBERO 权重热启动，保留 32 维内部动作投影。PiPER 的七维状态和动作由训练组原始帧计算 q01/q99 并归一化，再补齐模型维度。状态按离散输入编码入提示。每个训练样本预测未来 10 条绝对目标，约 0.50 秒。</p>
+<table><thead><tr><th>参数</th><th>首轮设置</th></tr></thead><tbody>
+<tr><td>LoRA 范围</td><td>动作专家 Gemma 300M 的注意力与 FFN，rank = 32，α = 32。冻结视觉、语言、基座和其他参数。</td></tr>
+<tr><td>优化</td><td>AdamW，峰值学习率 3×10⁻⁵，余弦降至 3×10⁻⁶，梯度范数限幅 1.0，关闭 EMA。</td></tr>
+<tr><td>首轮公平预算</td><td>原始组与增广组分别 200 步，微批 1，预热 20 步，种子 23。两个检查点分别加载后完成验证。</td></tr>
+<tr><td>比较指标</td><td>固定 24 个分布于留出录制的窗口。逐关节 MAE（rad）、夹爪 MAE（m）、两类 RMSE 分开报告。闭环再比较成功、时长和异常停止。</td></tr>
+</tbody></table>
+<p>本轮以无微调基座、原始 LoRA 和增广 LoRA 为对照。延长组从原始组检查点加载权重并重启优化器，追加 600 次更新。该组同时更改预算与微批大小，主要用于寻找更低动作误差的配置。四折留一与跨采集批次验证可检验单条留出录像带来的不确定性。</p>
+<aside><p>@@LORA_RESULT@@</p></aside>
+@@LORA_METRICS@@
+<p class="footnote"><a href="https://arxiv.org/abs/2106.09685">Hu 等，LoRA</a> · <a href="https://www.pi.website/download/pi05.pdf">Physical Intelligence，π₀.₅</a></p>
+</section>
+<section id="rlt">
+<h2>RL Token 及在线强化学习</h2>
+<h3>离线表征</h3>
+<p>锁定选定的 LoRA 检查点，对双相机和任务文本取最后一层视觉语言前缀特征，去除全掩码的第三相机位置。加一个可学习查询 token，经轻量 Transformer 压缩为 192 维。在真实示范上按有效 token 掩码自回归重建特征，保存每条源录制的特征、状态、专家动作及基座参考动作。比较留出重建 MSE 与置零 token 的 MSE，测量瓶颈是否确实被用到。</p>
+<h3>动作块与奖励</h3>
+<p>演员读入 RL Token、关节状态和 π₀.₅ 参考动作，在插头接近目标插孔、对齐和插入的关键阶段对最多 5 步（0.25 秒）动作给出有界残差。双 critic 使用实际执行的动作块，折扣按有效步数计算。RL Token 与参考 π₀.₅ 冻结。</p>
+<p>拟定的成功判据为插头进入指定插孔并完全就位，夹爪松开并退离后保持稳定。上线时由双视角或插入深度传感确认，同时分别记录镜头遮挡、人工介入、错插和超时。现有录像的成功字段为空，因此这轮离线数据的监督来自已记录动作。</p>
+<table><thead><tr><th>组件</th><th>设置及检查</th></tr></thead><tbody>
+<tr><td>补充方案</td><td>先用真实示范行为克隆初始化残差头。可在确认奖励及后继状态后评估离线 TD 校准。全零或全成功的静态回放只用于数值和分布检查。</td></tr>
+<tr><td>在线 TD3</td><td>演员/critic 学习率 1×10⁻⁴ / 3×10⁻⁴，γ = 0.99 / 步，τ = 0.005，每两步更新演员。参数留给首轮实测校准。</td></tr>
+<tr><td>回放与防偏差</td><td>缓存起止观测、参考动作、实际动作、逐步奖励、有效步数、终止与超时。训练数据与评估初始条件独立。定期比对固定初态和扰动初态表现。</td></tr>
+<tr><td>上线记录</td><td>需要真实控制/仿真入口以及重置、实测动作、奖励和终止返回。实体试验以已审核的工作空间、控制限位、超时及停机机制作为上线条件。</td></tr>
+</tbody></table>
+<p>闭环对照使用相同场景分层和起始分布，比较冻结 LoRA、仅残差行为克隆及在线 RLT。每组起步至少 30 个独立试次，记录成功率及 Wilson 95% 区间、成功耗时中位／P95、急停与介入率。保留每次试验的随机种子和回放记录。</p>
+<aside><p>@@RLT_RESULT@@</p></aside>
+@@RLT_METRICS@@
+<p class="footnote"><a href="https://arxiv.org/abs/2604.23073v2">Xu 等，RL Token v2</a> · <a href="https://arxiv.org/abs/1802.09477">Fujimoto 等，TD3</a></p>
+</section>
+<section id="figures-2d">
+<h2>二维图组 · 训练曲线与对照结果</h2>
+@@FIGURE_1@@
+@@FIGURE_2@@
+<p>图表布局参考本机下载的 π₀.₅ 与 RL Token v2 论文，把模型对照、训练曲线和消融放在可独立阅读的面板中。全部曲线和数值取自本次 PiPER 实验。来源名称、版本和文件校验见项目 <code>references.md</code>。</p>
+</section>
+<section id="figures-3d">
+<h2>三维图组 · PiPER 实测末端轨迹</h2>
+@@FIGURE_3@@
+<p>使用录制的末端反馈 <code>end_pose_m_rad</code> 前三维，单位换算为毫米。实线标记符合原录制监督条件的样本，浅线保留其余运动，虚线投影到图底面。圆点和方块标记录制的首尾。图中侧视和俯视采用等比例坐标轴。</p>
+<p>这组图使用机器人反馈坐标，展示四条源录像在进近、目标区域和返回段的轨迹覆盖。插入成功需要可验证的同步标签，现有四条录像的成功字段为空。</p>
+</section>
+<section id="reproduction">
+<h2>复现脚本、日志及验收</h2>
+<table><thead><tr><th>产物</th><th>远程位置</th></tr></thead><tbody>
+<tr><td>OpenPI 与运行环境</td><td><code>/root/autodl-tmp/openpi05</code></td></tr>
+<tr><td>部署与冒烟日志</td><td><code>/root/autodl-tmp/openpi05-setup/smoke.log</code>、<code>server.log</code></td></tr>
+<tr><td>权重和官方校验清单</td><td><code>/root/autodl-tmp/openpi05-cache/checkpoints/pi05_libero</code>、<code>/root/autodl-tmp/openpi05-setup/upstream-checkpoint.json</code></td></tr>
+<tr><td>PiPER 数据与实验入口</td><td><code>/root/autodl-tmp/aitachi-arms</code>，包含 <code>dataset/manifest.json</code>、<code>piper_openpi.py</code>、<code>rl_token.py</code> 和 <code>rlt_agent.py</code></td></tr>
+</tbody></table>
+<pre>cd /root/autodl-tmp
+OPENPI_PYTHON="$PWD/openpi05/.venv312/bin/python" bash openpi05-setup/smoke.sh
+cd aitachi-arms
+# task.json 保存了已确认的指令与原始记录的差异。
+../openpi05/.venv312/bin/python piper_openpi.py --run original --mode original --steps 200
+../openpi05/.venv312/bin/python piper_openpi.py --run augmented --mode augmented --steps 200
+../openpi05/.venv312/bin/python piper_openpi.py --run original --evaluate 199
+../openpi05/.venv312/bin/python piper_openpi.py --run augmented --evaluate 199
+../openpi05/.venv312/bin/python offline_experiment.py
+bash train_gpu_tuned.sh</pre>
+<p>验收顺序为官方权重逐文件校验、HTTP/WebSocket 推理、动作窗回溯、LoRA 梯度和检查点、留出轨迹误差、RL Token 消融、闭环试次。每条结果注明时间、版本、数据来源、训练阶段和可复现命令。</p>
+<p class="footnote"><a href="https://modelscope.cn/models/PommesPeter/openpi-assets">ModelScope 原生权重镜像</a> · <a href="https://github.com/Physical-Intelligence/openpi/tree/main/examples/libero">OpenPI LIBERO 示例</a></p>
+</section>
+</main></body></html>

@@ -1,0 +1,582 @@
+{
+  "task": "Find the brown block and place it in the white bowl.",
+  "fps": 20,
+  "action_horizon": 10,
+  "variants": [
+    {
+      "source_id": "20261130-111501-011",
+      "variant": 0,
+      "recipe": "baseline",
+      "rows": 458,
+      "group": "20261130-111501-011"
+    },
+    {
+      "source_id": "20261130-111501-011",
+      "variant": 1,
+      "recipe": "exposure_down",
+      "rows": 458,
+      "group": "20261130-111501-011"
+    },
+    {
+      "source_id": "20261130-111501-011",
+      "variant": 2,
+      "recipe": "exposure_up",
+      "rows": 458,
+      "group": "20261130-111501-011"
+    },
+    {
+      "source_id": "20261130-111501-011",
+      "variant": 3,
+      "recipe": "contrast_down",
+      "rows": 458,
+      "group": "20261130-111501-011"
+    },
+    {
+      "source_id": "20261130-111501-011",
+      "variant": 4,
+      "recipe": "contrast_up",
+      "rows": 458,
+      "group": "20261130-111501-011"
+    },
+    {
+      "source_id": "20261130-111501-011",
+      "variant": 5,
+      "recipe": "warm",
+      "rows": 458,
+      "group": "20261130-111501-011"
+    },
+    {
+      "source_id": "20261130-111501-011",
+      "variant": 6,
+      "recipe": "cool",
+      "rows": 458,
+      "group": "20261130-111501-011"
+    },
+    {
+      "source_id": "20261130-111501-011",
+      "variant": 7,
+      "recipe": "mild_blur",
+      "rows": 458,
+      "group": "20261130-111501-011"
+    },
+    {
+      "source_id": "20261130-111501-011",
+      "variant": 8,
+      "recipe": "crop_offset_left",
+      "rows": 458,
+      "group": "20261130-111501-011"
+    },
+    {
+      "source_id": "20261130-111501-011",
+      "variant": 9,
+      "recipe": "crop_offset_right",
+      "rows": 458,
+      "group": "20261130-111501-011"
+    },
+    {
+      "source_id": "20261130-111551-531",
+      "variant": 0,
+      "recipe": "baseline",
+      "rows": 461,
+      "group": "20261130-111551-531"
+    },
+    {
+      "source_id": "20261130-111551-531",
+      "variant": 1,
+      "recipe": "exposure_down",
+      "rows": 461,
+      "group": "20261130-111551-531"
+    },
+    {
+      "source_id": "20261130-111551-531",
+      "variant": 2,
+      "recipe": "exposure_up",
+      "rows": 461,
+      "group": "20261130-111551-531"
+    },
+    {
+      "source_id": "20261130-111551-531",
+      "variant": 3,
+      "recipe": "contrast_down",
+      "rows": 461,
+      "group": "20261130-111551-531"
+    },
+    {
+      "source_id": "20261130-111551-531",
+      "variant": 4,
+      "recipe": "contrast_up",
+      "rows": 461,
+      "group": "20261130-111551-531"
+    },
+    {
+      "source_id": "20261130-111551-531",
+      "variant": 5,
+      "recipe": "warm",
+      "rows": 461,
+      "group": "20261130-111551-531"
+    },
+    {
+      "source_id": "20261130-111551-531",
+      "variant": 6,
+      "recipe": "cool",
+      "rows": 461,
+      "group": "20261130-111551-531"
+    },
+    {
+      "source_id": "20261130-111551-531",
+      "variant": 7,
+      "recipe": "mild_blur",
+      "rows": 461,
+      "group": "20261130-111551-531"
+    },
+    {
+      "source_id": "20261130-111551-531",
+      "variant": 8,
+      "recipe": "crop_offset_left",
+      "rows": 461,
+      "group": "20261130-111551-531"
+    },
+    {
+      "source_id": "20261130-111551-531",
+      "variant": 9,
+      "recipe": "crop_offset_right",
+      "rows": 461,
+      "group": "20261130-111551-531"
+    },
+    {
+      "source_id": "20261130-111639-971",
+      "variant": 0,
+      "recipe": "baseline",
+      "rows": 458,
+      "group": "20261130-111639-971"
+    },
+    {
+      "source_id": "20261130-111639-971",
+      "variant": 1,
+      "recipe": "exposure_down",
+      "rows": 458,
+      "group": "20261130-111639-971"
+    },
+    {
+      "source_id": "20261130-111639-971",
+      "variant": 2,
+      "recipe": "exposure_up",
+      "rows": 458,
+      "group": "20261130-111639-971"
+    },
+    {
+      "source_id": "20261130-111639-971",
+      "variant": 3,
+      "recipe": "contrast_down",
+      "rows": 458,
+      "group": "20261130-111639-971"
+    },
+    {
+      "source_id": "20261130-111639-971",
+      "variant": 4,
+      "recipe": "contrast_up",
+      "rows": 458,
+      "group": "20261130-111639-971"
+    },
+    {
+      "source_id": "20261130-111639-971",
+      "variant": 5,
+      "recipe": "warm",
+      "rows": 458,
+      "group": "20261130-111639-971"
+    },
+    {
+      "source_id": "20261130-111639-971",
+      "variant": 6,
+      "recipe": "cool",
+      "rows": 458,
+      "group": "20261130-111639-971"
+    },
+    {
+      "source_id": "20261130-111639-971",
+      "variant": 7,
+      "recipe": "mild_blur",
+      "rows": 458,
+      "group": "20261130-111639-971"
+    },
+    {
+      "source_id": "20261130-111639-971",
+      "variant": 8,
+      "recipe": "crop_offset_left",
+      "rows": 458,
+      "group": "20261130-111639-971"
+    },
+    {
+      "source_id": "20261130-111639-971",
+      "variant": 9,
+      "recipe": "crop_offset_right",
+      "rows": 458,
+      "group": "20261130-111639-971"
+    },
+    {
+      "source_id": "20261130-112245-340",
+      "variant": 0,
+      "recipe": "baseline",
+      "rows": 608,
+      "group": "20261130-112245-340"
+    },
+    {
+      "source_id": "20261130-112245-340",
+      "variant": 1,
+      "recipe": "exposure_down",
+      "rows": 608,
+      "group": "20261130-112245-340"
+    },
+    {
+      "source_id": "20261130-112245-340",
+      "variant": 2,
+      "recipe": "exposure_up",
+      "rows": 608,
+      "group": "20261130-112245-340"
+    },
+    {
+      "source_id": "20261130-112245-340",
+      "variant": 3,
+      "recipe": "contrast_down",
+      "rows": 608,
+      "group": "20261130-112245-340"
+    },
+    {
+      "source_id": "20261130-112245-340",
+      "variant": 4,
+      "recipe": "contrast_up",
+      "rows": 608,
+      "group": "20261130-112245-340"
+    },
+    {
+      "source_id": "20261130-112245-340",
+      "variant": 5,
+      "recipe": "warm",
+      "rows": 608,
+      "group": "20261130-112245-340"
+    },
+    {
+      "source_id": "20261130-112245-340",
+      "variant": 6,
+      "recipe": "cool",
+      "rows": 608,
+      "group": "20261130-112245-340"
+    },
+    {
+      "source_id": "20261130-112245-340",
+      "variant": 7,
+      "recipe": "mild_blur",
+      "rows": 608,
+      "group": "20261130-112245-340"
+    },
+    {
+      "source_id": "20261130-112245-340",
+      "variant": 8,
+      "recipe": "crop_offset_left",
+      "rows": 608,
+      "group": "20261130-112245-340"
+    },
+    {
+      "source_id": "20261130-112245-340",
+      "variant": 9,
+      "recipe": "crop_offset_right",
+      "rows": 608,
+      "group": "20261130-112245-340"
+    }
+  ],
+  "recipes": [
+    [
+      "baseline",
+      1.0,
+      0,
+      1.0,
+      1.0,
+      0,
+      0,
+      0.0
+    ],
+    [
+      "exposure_down",
+      1.0,
+      -8,
+      1.0,
+      1.0,
+      0,
+      0,
+      0.0
+    ],
+    [
+      "exposure_up",
+      1.0,
+      8,
+      1.0,
+      1.0,
+      0,
+      0,
+      0.0
+    ],
+    [
+      "contrast_down",
+      0.9,
+      0,
+      1.0,
+      1.0,
+      0,
+      0,
+      0.0
+    ],
+    [
+      "contrast_up",
+      1.1,
+      0,
+      1.0,
+      1.0,
+      0,
+      0,
+      0.0
+    ],
+    [
+      "warm",
+      1.0,
+      0,
+      0.98,
+      1.035,
+      0,
+      0,
+      0.0
+    ],
+    [
+      "cool",
+      1.0,
+      0,
+      1.035,
+      0.98,
+      0,
+      0,
+      0.0
+    ],
+    [
+      "mild_blur",
+      1.0,
+      0,
+      1.0,
+      1.0,
+      0,
+      0,
+      0.65
+    ],
+    [
+      "crop_offset_left",
+      1.0,
+      0,
+      1.0,
+      1.0,
+      -2,
+      1,
+      0.0
+    ],
+    [
+      "crop_offset_right",
+      1.0,
+      0,
+      1.0,
+      1.0,
+      2,
+      -1,
+      0.0
+    ]
+  ],
+  "recordings": [
+    {
+      "id": "20261130-111501-011",
+      "raw_rows": 534,
+      "valid_rows": 458,
+      "segments": [
+        240,
+        44,
+        5,
+        31,
+        35,
+        103
+      ],
+      "horizon_10_windows": 408,
+      "source_time_ms_p50_p95_max": [
+        50.001,
+        51.014,
+        53.11
+      ],
+      "camera_skew_ms_p50_p95_max": [
+        9.084,
+        28.008,
+        39.985
+      ],
+      "action_min": [
+        1.4644534587860107,
+        0.0,
+        -1.1508526802062988,
+        -0.12178907543420792,
+        0.13693852722644806,
+        -0.4096287786960602,
+        -0.00019999999494757503
+      ],
+      "action_max": [
+        1.9462515115737915,
+        1.9190592765808105,
+        0.0,
+        0.35505232214927673,
+        1.0341598987579346,
+        0.5843187570571899,
+        0.062199998646974564
+      ],
+      "success_annotation": "unreviewed",
+      "quality_flags": {
+        "target_missing_or_gripper_angle_mode": 76
+      },
+      "labels_sha256": "5205db373f28a034749ccdc795278a4c0a85549312d64b24f3e7ca5506a38259"
+    },
+    {
+      "id": "20261130-111551-531",
+      "raw_rows": 529,
+      "valid_rows": 461,
+      "segments": [
+        150,
+        225,
+        86
+      ],
+      "horizon_10_windows": 434,
+      "source_time_ms_p50_p95_max": [
+        49.998,
+        50.63,
+        52.49
+      ],
+      "camera_skew_ms_p50_p95_max": [
+        9.542,
+        26.939,
+        35.121
+      ],
+      "action_min": [
+        1.4783811569213867,
+        0.0,
+        -1.084285855293274,
+        0.06408849358558655,
+        0.05595525726675987,
+        -0.059637900441884995,
+        -0.00019999999494757503
+      ],
+      "action_max": [
+        1.925482153892517,
+        1.9049570560455322,
+        0.0,
+        0.4017573297023773,
+        1.2217304706573486,
+        0.13644984364509583,
+        0.062300000339746475
+      ],
+      "success_annotation": "unreviewed",
+      "quality_flags": {
+        "target_missing_or_gripper_angle_mode": 68
+      },
+      "labels_sha256": "0bb5904d20528cc2f1b64c1bb02682303d6653c54b43d331d76f0e5d38a64a7b"
+    },
+    {
+      "id": "20261130-111639-971",
+      "raw_rows": 523,
+      "valid_rows": 458,
+      "segments": [
+        302,
+        28,
+        128
+      ],
+      "horizon_10_windows": 431,
+      "source_time_ms_p50_p95_max": [
+        50.0,
+        50.602,
+        52.979
+      ],
+      "camera_skew_ms_p50_p95_max": [
+        10.244,
+        27.796,
+        41.135
+      ],
+      "action_min": [
+        1.4540163278579712,
+        0.0,
+        -1.0587167739868164,
+        0.05469861999154091,
+        0.2019171416759491,
+        -0.38931313157081604,
+        -0.00019999999494757503
+      ],
+      "action_max": [
+        1.9225499629974365,
+        1.8523528575897217,
+        0.0,
+        0.6017022728919983,
+        1.006042718887329,
+        0.3611609935760498,
+        0.061500001698732376
+      ],
+      "success_annotation": "unreviewed",
+      "quality_flags": {
+        "target_missing_or_gripper_angle_mode": 65,
+        "camera_stale": 1
+      },
+      "labels_sha256": "e882a736a24b427062b8e4471c8b4f60c199cfa4cae2c97d1e8f7f09d067c87d"
+    },
+    {
+      "id": "20261130-112245-340",
+      "raw_rows": 683,
+      "valid_rows": 608,
+      "segments": [
+        286,
+        28,
+        13,
+        7,
+        9,
+        34,
+        17,
+        214
+      ],
+      "horizon_10_windows": 538,
+      "source_time_ms_p50_p95_max": [
+        50.002,
+        50.597,
+        52.986
+      ],
+      "camera_skew_ms_p50_p95_max": [
+        9.099,
+        25.42,
+        37.091
+      ],
+      "action_min": [
+        1.4571404457092285,
+        0.0,
+        -1.3425770998001099,
+        0.03265510872006416,
+        0.189542755484581,
+        -0.29715976119041443,
+        -0.00019999999494757503
+      ],
+      "action_max": [
+        1.876909613609314,
+        2.0158379077911377,
+        0.0,
+        0.5359207987785339,
+        1.2217304706573486,
+        0.22481586039066315,
+        0.053300000727176666
+      ],
+      "success_annotation": "unreviewed",
+      "quality_flags": {
+        "target_missing_or_gripper_angle_mode": 75,
+        "camera_stale": 1
+      },
+      "labels_sha256": "2f8eb8d2b65d05add1c34560d37d610daf571b2e7186c3847a73d639e7d55d2f"
+    }
+  ],
+  "new_independent_trajectories": 0,
+  "actions": "absolute J1-J6 in radians and gripper opening in meters",
+  "training_task": "Insert the plug into the white power strip.",
+  "validation_recording": "20261130-112245-340",
+  "split_group": "original recording id"
+}

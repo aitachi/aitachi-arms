@@ -1,0 +1,13 @@
+{
+  "sample_interval_s": 1,
+  "period": "First logged optimizer update until checkpoint save start",
+  "start_local": "2026-11-30T12:15:06.281796",
+  "end_local": "2026-11-30T12:19:09.437000",
+  "samples": 243,
+  "mean_gpu_utilization_percent": 98.87654320987654,
+  "median_gpu_utilization_percent": 100,
+  "min_gpu_utilization_percent": 61,
+  "samples_at_least_90_percent": 234,
+  "peak_used_memory_mib": 8611,
+  "mean_power_w": 418.02444444444444
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "epoch": 1,
+    "train_mse": 1.2450594703356426,
+    "validation_mse": 1.108153611421585,
+    "zero_token_validation_mse": 1.1087185740470886,
+    "validation_source": "20261130-112245-340"
+  },
+  {
+    "epoch": 2,
+    "train_mse": 1.0834014316399891,
+    "validation_mse": 1.0064735859632492,
+    "zero_token_validation_mse": 1.0075484365224838,
+    "validation_source": "20261130-112245-340"
+  },
+  {
+    "epoch": 3,
+    "train_mse": 0.9791857749223709,
+    "validation_mse": 0.8920256346464157,
+    "zero_token_validation_mse": 0.893392950296402,
+    "validation_source": "20261130-112245-340"
+  },
+  {
+    "epoch": 4,
+    "train_mse": 0.8674991130828857,
+    "validation_mse": 0.7780346721410751,
+    "zero_token_validation_mse": 0.7797515094280243,
+    "validation_source": "20261130-112245-340"
+  },
+  {
+    "epoch": 5,
+    "train_mse": 0.7684956789016724,
+    "validation_mse": 0.6861430406570435,
+    "zero_token_validation_mse": 0.6878820210695267,
+    "validation_source": "20261130-112245-340"
+  },
+  {
+    "epoch": 6,
+    "train_mse": 0.7005922098954519,
+    "validation_mse": 0.6337939351797104,
+    "zero_token_validation_mse": 0.6353708207607269,
+    "validation_source": "20261130-112245-340"
+  },
+  {
+    "epoch": 7,
+    "train_mse": 0.66681640346845,
+    "validation_mse": 0.6124651432037354,
+    "zero_token_validation_mse": 0.6139861792325974,
+    "validation_source": "20261130-112245-340"
+  },
+  {
+    "epoch": 8,
+    "train_mse": 0.6469675799210867,
+    "validation_mse": 0.5997083187103271,
+    "zero_token_validation_mse": 0.601249024271965,
+    "validation_source": "20261130-112245-340"
+  },
+  {
+    "epoch": 9,
+    "train_mse": 0.6305182824532191,
+    "validation_mse": 0.5882807224988937,
+    "zero_token_validation_mse": 0.5899214148521423,
+    "validation_source": "20261130-112245-340"
+  },
+  {
+    "epoch": 10,
+    "train_mse": 0.6151369710763296,
+    "validation_mse": 0.5758828222751617,
+    "zero_token_validation_mse": 0.5776365548372269,
+    "validation_source": "20261130-112245-340"
+  },
+  {
+    "epoch": 11,
+    "train_mse": 0.6000225096940994,
+    "validation_mse": 0.563134491443634,
+    "zero_token_validation_mse": 0.5651515126228333,
+    "validation_source": "20261130-112245-340"
+  },
+  {
+    "epoch": 12,
+    "train_mse": 0.5854652374982834,
+    "validation_mse": 0.550222858786583,
+    "zero_token_validation_mse": 0.5529374182224274,
+    "validation_source": "20261130-112245-340"
+  }
+]

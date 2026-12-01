@@ -1,0 +1,53 @@
+LoRA selection: {"objective": "lowest normalized_mae on the source-group validation recording", "selected": "original-extended-b4", "candidates": {"original-extended-b4": {"holdout": "20261130-112245-340", "sampled_windows": 24, "normalized_mae": 0.2601370426074567, "joint_mae_rad": [0.06252910883536776, 0.16551323817256847, 0.16920308421790167, 0.07935337884835905, 0.1908602715420476, 0.10796335197361799], "gripper_mae_m": 0.009177727438798002, "joint_rmse_rad": 0.19357874394200883, "gripper_rmse_m": 0.019165236203074427}}, "checkpoint_number": 599}
+Cached 32 frozen π0.5 prefix features for 20261130-111501-011
+Cached 32 frozen π0.5 prefix features for 20261130-111551-531
+Cached 32 frozen π0.5 prefix features for 20261130-111639-971
+Cached 32 frozen π0.5 prefix features for 20261130-112245-340
+{"epoch": 1, "train_mse": 1.2450594703356426, "validation_mse": 1.108153611421585, "zero_token_validation_mse": 1.1087185740470886, "validation_source": "20261130-112245-340"}
+{"epoch": 2, "train_mse": 1.0834014316399891, "validation_mse": 1.0064735859632492, "zero_token_validation_mse": 1.0075484365224838, "validation_source": "20261130-112245-340"}
+{"epoch": 3, "train_mse": 0.9791857749223709, "validation_mse": 0.8920256346464157, "zero_token_validation_mse": 0.893392950296402, "validation_source": "20261130-112245-340"}
+{"epoch": 4, "train_mse": 0.8674991130828857, "validation_mse": 0.7780346721410751, "zero_token_validation_mse": 0.7797515094280243, "validation_source": "20261130-112245-340"}
+{"epoch": 5, "train_mse": 0.7684956789016724, "validation_mse": 0.6861430406570435, "zero_token_validation_mse": 0.6878820210695267, "validation_source": "20261130-112245-340"}
+{"epoch": 6, "train_mse": 0.7005922098954519, "validation_mse": 0.6337939351797104, "zero_token_validation_mse": 0.6353708207607269, "validation_source": "20261130-112245-340"}
+{"epoch": 7, "train_mse": 0.66681640346845, "validation_mse": 0.6124651432037354, "zero_token_validation_mse": 0.6139861792325974, "validation_source": "20261130-112245-340"}
+{"epoch": 8, "train_mse": 0.6469675799210867, "validation_mse": 0.5997083187103271, "zero_token_validation_mse": 0.601249024271965, "validation_source": "20261130-112245-340"}
+{"epoch": 9, "train_mse": 0.6305182824532191, "validation_mse": 0.5882807224988937, "zero_token_validation_mse": 0.5899214148521423, "validation_source": "20261130-112245-340"}
+{"epoch": 10, "train_mse": 0.6151369710763296, "validation_mse": 0.5758828222751617, "zero_token_validation_mse": 0.5776365548372269, "validation_source": "20261130-112245-340"}
+{"epoch": 11, "train_mse": 0.6000225096940994, "validation_mse": 0.563134491443634, "zero_token_validation_mse": 0.5651515126228333, "validation_source": "20261130-112245-340"}
+{"epoch": 12, "train_mse": 0.5854652374982834, "validation_mse": 0.550222858786583, "zero_token_validation_mse": 0.5529374182224274, "validation_source": "20261130-112245-340"}
+Traceback (most recent call last):
+  File "/root/autodl-tmp/piper-pi05/offline_experiment.py", line 134, in <module>
+    main()
+  File "/root/autodl-tmp/piper-pi05/offline_experiment.py", line 126, in main
+    train_residual(cfg, BASE / "rlt" / selected / str(args.step), holdout, args.seed)
+  File "/root/autodl-tmp/piper-pi05/offline_experiment.py", line 71, in train_residual
+    estimate = actor(x[idx], ref[idx], dropout=True)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/autodl-tmp/piper-pi05/rlt_agent.py", line 36, in forward
+    shift = torch.tanh(self.body(torch.cat((state, condition), dim=-1))) * self.residual_cap
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/container.py", line 244, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/site-packages/torch/nn/modules/linear.py", line 125, in forward
+    return F.linear(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: mat1 and mat2 must have the same dtype, but got Double and Float
