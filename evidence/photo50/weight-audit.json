@@ -1,0 +1,17 @@
+{
+  "total_tensor_leaves": 61,
+  "frozen_identical": 51,
+  "adapter_verified": 10,
+  "per_adapter_sha256": {
+    "PaliGemma/llm/layers/attn/attn_vec_einsum_1/lora_a": "7e881614c28ca019d647d64496f0583aa781b22b4df9aa41698d2fb28a15e4d1",
+    "PaliGemma/llm/layers/attn/attn_vec_einsum_1/lora_b": "7704a5a273270af7f2ada5a542f54be750284896836cf300107bb0bf1ef65ba3",
+    "PaliGemma/llm/layers/attn/kv_einsum_1/lora_a": "02c4aa51da4f735b47fc2a2c7de8f783d87704ef2db1dd3005662cffa5c1035f",
+    "PaliGemma/llm/layers/attn/kv_einsum_1/lora_b": "724962129fe30a788055a9eeadb7e1423362b0c445e1962b9870abd21a2816bd",
+    "PaliGemma/llm/layers/attn/q_einsum_1/lora_a": "1c23b551b933bf9e2a0213a8a932d4da18198236e01ec3cdf6967c826b24ee8c",
+    "PaliGemma/llm/layers/attn/q_einsum_1/lora_b": "e5f8150a4cd14bd1d94f1c1940e2ed2b357ee7444b41d57fa469101247ce522b",
+    "PaliGemma/llm/layers/mlp_1/gating_einsum_lora_a": "b9e9eda84b0ae4c58919ebbf0a46ff24dfe2b8d58658717e7194efd53396e278",
+    "PaliGemma/llm/layers/mlp_1/gating_einsum_lora_b": "6fa5d4e56e6bdf21daaa74f0940255ec31ff23945c539c96f6946c96091f50d8",
+    "PaliGemma/llm/layers/mlp_1/linear_lora_a": "a228e055a5aa7d824f4838a13596b8a380c795ee6d822ced5b7ba777d83a65ab",
+    "PaliGemma/llm/layers/mlp_1/linear_lora_b": "0c47e0153e6b9d760c486ebedbc3866f7649c396c939f040fefafdf1419c3a07"
+  }
+}

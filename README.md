@@ -29,7 +29,14 @@ An inverse-kinematics controller generated **50 replay-verified near-socket demo
 
 Success requires retaining the grasp and keeping both blades aligned at a depth of 10–17 mm for three consecutive control steps. The fresh holdout and regression sets each contain 100 initial states. The video illustrates the task. Reported success rates come from closed-loop simulation.
 
-<!-- photo50-metrics -->
+| Frozen policy at evaluation | Regression successes / 100 | Fresh holdout successes / 100 |
+| --- | ---: | ---: |
+| Previous LoRA | 1 | 2 |
+| LoRA trained on 50 demonstrations | 5 | 1 |
+| LoRA + PPO | 5 | 3 |
+| LoRA + RL-token | 6 | 4 |
+
+Across **800 paired simulation episodes**, no policy released the plug early. The RL-token branch succeeded on three additional fresh seeds relative to the new LoRA and lost none (exact paired p = 0.25). In 75 of its 96 fresh failures, the two blades never aligned simultaneously. These results leave substantial uncertainty about a repeatable gain. [Paired results and failure counts](evidence/photo50/analysis.json)
 
 Round two used an earlier fixture. Across 100 paired initial states per engine, LoRA achieved 19 successes in MuJoCo and 0 in SAPIEN. The local residual RL policy achieved 1 and 0, respectively. Hardware success rates still require independent measurement. [Round-two evaluation](evidence/round2/README.md)
 

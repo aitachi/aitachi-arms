@@ -1,0 +1,158 @@
+{
+  "scores": {
+    "prior": {
+      "regression": {
+        "success": 1,
+        "released": 0,
+        "timeout": 99,
+        "timeout_causes": {
+          "never_aligned": 75,
+          "lost_alignment": 21,
+          "depth_or_hold": 3
+        },
+        "median_depth_mm": -0.04,
+        "ci": [
+          0.2,
+          5.4
+        ]
+      },
+      "new": {
+        "success": 2,
+        "released": 0,
+        "timeout": 98,
+        "timeout_causes": {
+          "never_aligned": 84,
+          "lost_alignment": 11,
+          "depth_or_hold": 3
+        },
+        "median_depth_mm": -0.1,
+        "ci": [
+          0.6,
+          7.0
+        ]
+      }
+    },
+    "lora": {
+      "regression": {
+        "success": 5,
+        "released": 0,
+        "timeout": 95,
+        "timeout_causes": {
+          "never_aligned": 73,
+          "lost_alignment": 21,
+          "depth_or_hold": 1
+        },
+        "median_depth_mm": -0.12,
+        "ci": [
+          2.2,
+          11.2
+        ]
+      },
+      "new": {
+        "success": 1,
+        "released": 0,
+        "timeout": 99,
+        "timeout_causes": {
+          "never_aligned": 77,
+          "lost_alignment": 20,
+          "depth_or_hold": 2
+        },
+        "median_depth_mm": -0.1,
+        "ci": [
+          0.2,
+          5.4
+        ]
+      }
+    },
+    "ppo": {
+      "regression": {
+        "success": 5,
+        "released": 0,
+        "timeout": 95,
+        "timeout_causes": {
+          "never_aligned": 73,
+          "lost_alignment": 21,
+          "depth_or_hold": 1
+        },
+        "median_depth_mm": -0.14,
+        "ci": [
+          2.2,
+          11.2
+        ]
+      },
+      "new": {
+        "success": 3,
+        "released": 0,
+        "timeout": 97,
+        "timeout_causes": {
+          "never_aligned": 79,
+          "lost_alignment": 17,
+          "depth_or_hold": 1
+        },
+        "median_depth_mm": -0.11,
+        "ci": [
+          1.0,
+          8.5
+        ]
+      }
+    },
+    "token": {
+      "regression": {
+        "success": 6,
+        "released": 0,
+        "timeout": 94,
+        "timeout_causes": {
+          "never_aligned": 73,
+          "lost_alignment": 20,
+          "depth_or_hold": 1
+        },
+        "median_depth_mm": -0.11,
+        "ci": [
+          2.8,
+          12.5
+        ]
+      },
+      "new": {
+        "success": 4,
+        "released": 0,
+        "timeout": 96,
+        "timeout_causes": {
+          "never_aligned": 75,
+          "lost_alignment": 18,
+          "depth_or_hold": 3
+        },
+        "median_depth_mm": -0.1,
+        "ci": [
+          1.6,
+          9.8
+        ]
+      }
+    }
+  },
+  "paired_new": {
+    "lora-prior": {
+      "gain": 1,
+      "loss": 2,
+      "delta_pp": -1,
+      "p": 1.0
+    },
+    "ppo-lora": {
+      "gain": 2,
+      "loss": 0,
+      "delta_pp": 2,
+      "p": 0.5
+    },
+    "token-lora": {
+      "gain": 3,
+      "loss": 0,
+      "delta_pp": 3,
+      "p": 0.25
+    },
+    "token-ppo": {
+      "gain": 3,
+      "loss": 2,
+      "delta_pp": 1,
+      "p": 1.0
+    }
+  }
+}

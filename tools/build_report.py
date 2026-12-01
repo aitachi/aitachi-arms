@@ -93,4 +93,12 @@ settings["summary"]=(f'第二轮在每个引擎使用 100 组共享初态。基�
                      f'MuJoCo {second_round_result("mujoco")}；SAPIEN {second_round_result("sapien")}。'
                      '下文给出同初态的新旧策略比较、夹爪与六轴控制干预，以及逐种子的失败轨迹。')
 settings["status"].append(("第二轮配对评估","完成","两个引擎各 100 个独立种子，核验机器人关节及插排初态，收录新旧策略及 IK 控制。"))
+photo=PROJECT/"evidence/photo50/analysis.json"
+if photo.is_file():
+    scores=json.loads(photo.read_text())["scores"]
+    settings["title"]="照片校准后的 MuJoCo 插接训练与闭环对照"
+    settings["summary"]=(f'用 50 条已回放的双视角示范继续训练 π0.5 rank-32 LoRA，再独立训练 PPO 和 RL-token。'
+        f'在新留出集的 100 个配对初态上，上一轮 LoRA、本轮 LoRA、PPO 和 RL-token 分别成功 '
+        + "、".join(str(scores[m]["new"]["success"]) for m in ("prior","lora","ppo","token"))+" 次。")
+    settings["status"].append(("照片校准与独立分支","完成","50 条近孔示范、两组 100 个配对测试初态。"))
 render(settings, PROJECT / "reports" / "aitachi-arms-training-report")

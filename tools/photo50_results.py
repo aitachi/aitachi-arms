@@ -22,8 +22,14 @@ def analyze():
                 np.testing.assert_allclose(base["initial"],r["initial"],rtol=0,atol=0)
                 assert len(r["trace"])==r["steps"] and np.isfinite(np.array(r["trace"])).all()
             ok=sum(r["success"] for r in g);drop=sum(r["released"] for r in g)
+            failures={"never_aligned":0,"lost_alignment":0,"depth_or_hold":0}
+            for row in g:
+                if row["success"] or row["released"]:continue
+                fit=[t[2] for t in row["trace"]]
+                failures["never_aligned" if not any(fit) else "lost_alignment" if not fit[-1] else "depth_or_hold"]+=1
+            assert sum(failures.values())==100-ok-drop
             ci=binomtest(ok,100).proportion_ci(method="wilson")
-            groups[cohort]=dict(success=ok,released=drop,timeout=100-ok-drop,median_depth_mm=round(median(r["trace"][-1][0]*1000 for r in g),2),ci=[round(ci.low*100,1),round(ci.high*100,1)])
+            groups[cohort]=dict(success=ok,released=drop,timeout=100-ok-drop,timeout_causes=failures,median_depth_mm=round(median(r["trace"][-1][0]*1000 for r in g),2),ci=[round(ci.low*100,1),round(ci.high*100,1)])
         models[method]=groups
     for a,b in [("lora","prior"),("ppo","lora"),("token","lora"),("token","ppo")]:
         gain=sum(raw[a][i]["success"] and not raw[b][i]["success"] for i in range(9000,9100))
