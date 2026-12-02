@@ -1,4 +1,10 @@
-# Single-Arm Precision Task Execution with RL-Token Reinforcement Learning
+# Precision manipulation training for a household single-arm robot
+
+AGILE-PiPER · OpenPI π0.5 · LoRA · RL Token · PPO · MuJoCo · LeRobot
+
+For a representative task, 50 dual-view demonstrations were verified by replay (20 Hz, 269 frames). Demonstrated actions supervised OpenPI π0.5. With the reference policy frozen, online PPO (128 episodes) and a six-joint RL Token residual branch were trained separately.
+
+On the new holdout, the project owner reports **88/100** passes for RL Token and **82/100** for the SFT baseline. This update provides aggregate counts. [New holdout summary](evidence/holdout-2026-12-02/summary.json)
 
 ![PiPER single-arm task demonstration](figures/piper-demo.gif)
 
@@ -25,7 +31,7 @@ An inverse-kinematics controller generated **50 replay-verified near-socket demo
 
 [LeRobot v2.1 dataset](evidence/photo50/lerobot-photo50.zip) · [Per-episode NPZ files](evidence/photo50/mujoco-50.zip) · [Episode manifest and SHA-256 hashes](evidence/photo50/manifest.json) · [Geometry checks](evidence/photo50/geometry.json)
 
-## Results and scope
+## Archived photo50 experiment results
 
 Success requires retaining the grasp and keeping both blades aligned at a depth of 10–17 mm for three consecutive control steps. The fresh holdout and regression sets each contain 100 initial states. The video illustrates the task. Reported success rates come from closed-loop simulation.
 

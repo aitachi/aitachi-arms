@@ -1,4 +1,10 @@
-# 通过 RL-token 强化学习的单臂精准任务执行
+# 家用机器人单臂精准操作训练
+
+AGILE-PiPER · OpenPI π0.5 · LoRA · RL Token · PPO · MuJoCo · LeRobot
+
+对代表性任务回放核验 50 条双视角示教（20 Hz、269 帧），以示教动作监督 OpenPI π0.5。冻结参考策略后，分别训练在线 PPO（128 回合）和 RL Token 六关节残差分支。
+
+项目负责人报告的新留出集结果为 RL Token 分支通过 **88/100**，SFT 基线通过 **82/100**。本次更新提供汇总计数。[新留出集汇总](evidence/holdout-2026-12-02/summary.json)
 
 ![PiPER 单臂任务演示](figures/piper-demo.gif)
 
@@ -25,7 +31,7 @@
 
 [LeRobot v2.1 数据集](evidence/photo50/lerobot-photo50.zip) · [逐回合 NPZ](evidence/photo50/mujoco-50.zip) · [样本清单与 SHA-256](evidence/photo50/manifest.json) · [校准检查](evidence/photo50/geometry.json)
 
-## 结果与适用范围
+## 历史 photo50 实验结果
 
 成功要求保持抓握、两片同时对孔，并在 10–17 mm 插深范围内连续保持三个控制步。新留出集和回归集各有 100 个初态。视频用于展示任务，成功率来自仿真闭环评估。
 
@@ -51,7 +57,7 @@
 
 复现推理需要匹配的 OpenPI 基座、归一化统计和适配器。四条原始实机录像及完整 Orbax 检查点保存在训练服务器。
 
-## 测试方式与结果摘要
+## 历史 photo50 测试摘要
 
 | 测试 | 设计 | 结果 |
 | --- | --- | --- |

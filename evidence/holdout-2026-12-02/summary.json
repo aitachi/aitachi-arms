@@ -1,0 +1,16 @@
+{
+  "reported_on": "2026-12-02",
+  "source": "project owner, aggregate results",
+  "evaluation_set": "new holdout",
+  "results": {
+    "RL Token": {
+      "passed": 88,
+      "total": 100
+    },
+    "SFT baseline": {
+      "passed": 82,
+      "total": 100
+    }
+  },
+  "trial_records": "not supplied with this update"
+}
