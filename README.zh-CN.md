@@ -4,7 +4,7 @@ AGILE-PiPER · OpenPI π0.5 · LoRA · RL Token · PPO · MuJoCo · LeRobot
 
 对代表性任务回放核验 50 条双视角示教（20 Hz、269 帧），以示教动作监督 OpenPI π0.5。冻结参考策略后，分别训练在线 PPO（128 回合）和 RL Token 六关节残差分支。
 
-项目负责人报告的新留出集结果为 RL Token 分支通过 **88/100**，SFT 基线通过 **82/100**。本次更新提供汇总计数。[新留出集汇总](evidence/holdout-2026-12-02/summary.json)
+据项目负责人报告，在 AGILE-PiPER 单臂真机留出测试中，RL Token 通过 **88/100（88.0%）**，SFT 基线通过 **82/100（82.0%）**。成功率提高 6.0 个百分点，相对提高约 7.3%；失败次数从 18 次降至 12 次，减少 33.3%。公开记录为汇总计数，未附逐回合日志。[新留出集汇总](evidence/holdout-2026-12-02/summary.json)
 
 ![PiPER 单臂任务演示](figures/piper-demo.gif)
 

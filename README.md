@@ -4,7 +4,7 @@ AGILE-PiPER · OpenPI π0.5 · LoRA · RL Token · PPO · MuJoCo · LeRobot
 
 For a representative task, 50 dual-view demonstrations were verified by replay (20 Hz, 269 frames). Demonstrated actions supervised OpenPI π0.5. With the reference policy frozen, online PPO (128 episodes) and a six-joint RL Token residual branch were trained separately.
 
-On the new holdout, the project owner reports **88/100** passes for RL Token and **82/100** for the SFT baseline. This update provides aggregate counts. [New holdout summary](evidence/holdout-2026-12-02/summary.json)
+The project owner reports **88/100 (88.0%)** passes for RL Token and **82/100 (82.0%)** for the SFT baseline on the physical AGILE-PiPER single-arm holdout. The success rate rose by 6.0 percentage points (about 7.3% relative), and failures fell from 18 to 12 (33.3% fewer). The public record provides aggregate counts only. [New holdout summary](evidence/holdout-2026-12-02/summary.json)
 
 ![PiPER single-arm task demonstration](figures/piper-demo.gif)
 
